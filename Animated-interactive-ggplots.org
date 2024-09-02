@@ -1,0 +1,168 @@
+** Background
+
+[[https://github.com/tdhock/animint2][animint2]] is an R package for making interactive animated data
+visualizations on the web, using ggplot syntax and two new keywords:
+- *showSelected=variable* means that only the subset of the data that
+  corresponds to the selected value of *variable* will be shown.
+- *clickSelects=variable* means that clicking a plot element will
+  change the currently selected value of *variable*.
+Toby Dylan Hocking initiated the project in 2013, and Susan VanderPlas
+(2013), Carson Sievert (2014), Tony Tsai (2015), Kevin Ferris (2015),
+Faizan Khan (2016-2017), Vivek Kumar (2018), Himanshu Singh (2020),
+Yufan Fei (2022-2023), and Jocelyn Chen (2023) have provided important
+contributions during previous GSOC projects.
+
+[[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch02-ggplot2.html][The animint2 manual]] is the definitive reference on how to design data
+visualizations using animint2.
+
+** Related work
+
+Standard R graphics are based on the pen and paper model, which makes
+animations and interactivity difficult to accomplish. Some existing
+packages that provide interactivity and/or animation are
+- Non-interactive animations can be accomplished with 
+  [[http://yihui.name/animation/][animation]]/[[https://github.com/tdhock/gganim][gganim]]/[[https://github.com/thomasp85/gganimate][gganimate]]/[[https://www.plotteus.dev/docs/introduction][plotteus]] (animint2 provides interactions
+  other than moving forward/back in time).
+- Some interactions with non-animated linked plots can be done with
+  the [[https://github.com/ggobi/cranvas/wiki][qtbase, qtpaint, and cranvas packages]] (animint2 provides
+  animation and showSelected).
+- Linked plots in the web are possible using [[http://www.omegahat.org/SVGAnnotation/SVGAnnotationPaper/SVGAnnotationPaper.html][SVGAnnotation]] or [[http://sjp.co.nz/projects/gridsvg/][gridSVG]]
+  but using these to create such a visualization requires knowledge of
+  Javascript (animint2 designers write only R/ggplot2 code). 
+- The [[https://r-forge.r-project.org/scm/viewvc.php/pkg/?root=svgmaps][svgmaps]] package defines interactivity (hrefs, tooltips) in R
+  code using igeoms, and exports SVG plots using gridSVG, but does not
+  support showing/hiding data subsets (animint2 does). 
+- The [[https://github.com/rstudio/ggvis][ggvis]] package defines a grammar of interactive graphics that
+  relies on [[https://github.com/rstudio/shiny][shiny]]'s reactivity model for most of its interactive
+  capabilities (animint2 does not need a shiny server). Like
+  [[https://github.com/vegawidget/vegawidget][vegawidget]]/[[https://github.com/hrbrmstr/vegalite][vegalite]] it uses [[https://github.com/trifacta/vega][Vega]] but does not support the
+  interactive clickSelects/showSelected keywords (animint2 does).
+- [[https://plotly-r.com/client-side-linking.html][plotly]] supports client-side interactions without a shiny server, but
+  does not support the interactive clickSelects/showSelected keywords
+  (animint2 does).
+- [[https://github.com/great-northern-diver/loon][loon]] provides interactive graphics using the tcltk R package, and is
+  great for exploratory graphics, but does not support the interactive
+  clickSelects/showSelected keywords (animint2 does).
+- [[http://cran.r-project.org/web/packages/RIGHT/][RIGHT]] and [[http://dc-js.github.io/dc.js/][DC]] implement interactive plots for some specific plot
+  types (animint2 uses the multi-layered grammar of graphics so is not
+  limited to pre-defined plot types).
+For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2018.1513367?journalCode=ucgs20][The animint JCGS paper by Sievert et al
+(2018)]], the [[http://cran.r-project.org/web/views/Graphics.html][Graphics]] and [[http://cran.r-project.org/web/views/WebTechnologies.html][Web technologies]] task views on CRAN, and
+[[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis Group]].
+
+** GSOC coding project: new animint2 features + gallery
+
+The goal of this GSOC project is to implement new features for
+animint2 in order to
+
+- [[https://github.com/animint/animint2/issues/115][layout ggplots in a HTML table]], using rowspan and colspan so that,
+  for example, one plot can be rendered to the left of two plots
+  stacked on top of each other.
+- make it possible to do more kinds of interactive data visualization
+  (see below for specific ideas), and
+- port the [[https://rcdata.nau.edu/genomic-ml/animint-gallery/][gallery from the NAU rcdata server]] (~50 data viz with links
+  to R source code), to [[https://animint.github.io/gallery/][the new GitHub Pages gallery]]. 
+  This builds on previous work by Nhi Truong in GSOC'24, see related issues/PRs: 
+  - [[https://github.com/animint/gallery/issues/18][issues with some data viz]]
+  - [[https://github.com/animint/gallery/issues/16][data viz won't be ported due to duplication]]
+  - [[https://github.com/animint/gallery/issues/7][data viz which can not be ported due to missing files]]
+  - This task should be relatively easy, but you first need to make a
+    plan/list of data viz which have already been ported, and to do
+    that you need to carefully examine the data viz in the old and new
+    galleries.
+- automatic generation of interaction prompts. It would be great to
+  have a little question mark (?) icon next to each plot, when
+  clicked, we show bullet points that list what interactions are
+  possible with this plot. One bullet point per clickSelects. For
+  example, "Click point to select country" or "Click rect to select
+  year." 
+
+An ideal contributor project will also plan to write some tests and
+documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]). 
+- tests and bugfix for =geom_abline= which does not render correctly
+  in some situations, for example Kernel space features plot on
+  [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch12-SVM.html][Ch12-SVM]] in Animint2 Manual.
+- Currently, display of selection state can be configured via
+  alpha_off/color_off/fill_off params, but would be nice to generalize this
+  to other params (size, etc), and [[https://github.com/animint/animint2/issues/110][emit helpful error messages]].
+- Previously Faizan implemented updating of axes/legends after
+  changing the currently displayed data subset. Currently the
+  computations are done in the compiler but there are some
+  limitations, so it would be preferable to move the computations to
+  the renderer. See issue, [[https://github.com/animint/animint2/issues/48][move scale range calculation to renderer]].
+- fixing any of the other issues, https://github.com/tdhock/animint2/issues
+
+Any other ideas for improving Animint are welcome, as long as they can
+fit in the 3-month coding time frame.
+
+** Expected impact
+
+Animint2 already provides useRs with some unique features for
+interactive data visualization. At the end of GSOC, the animint2
+package will be easier to maintain, and have even more features,
+tests, documentation, and gallery examples.
+
+** Frequently Asked Questions
+
+*** Does a contributor need to know both JavaScript and R?
+
+YES. If you don't know JavaScript then I suggest you read some
+tutorials, e.g. [[https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/JavaScript_basics][Mozilla JavaScript basics]], [[http://www.w3schools.com/js/][W3Schools]], [[https://observablehq.com/@mbostock][mbostock's D3 examples]].
+
+** Mentors
+
+Please get in touch with EVALUATING MENTOR [[https://github.com/tdhock][Toby Dylan Hocking]]
+<toby.hocking@r-project.org> and 
+[[https://github.com/Faye-yufan][Yufan Fei]] <yufanfei8@gmail.com>
+after completing at least one of the tests below.
+
+** Tests
+
+Do one or several --- doing more hard tests makes you more likely to
+be selected.
+- Easy: do one of the exercises listed in one of the chapters of the
+  animint2 Manual, and upload your visualization to the web using
+  [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch05-sharing.html#pages][animint2pages]].
+  Include a link to your rendered data viz along with
+  your R source code. Even better: use animint2 to visualize some data
+  from your domain of expertise. Show an example of an error that you
+  see when animint2 is loaded/attached at the same time as standard
+  ggplot2.
+- Medium: translate an [[https://yihui.org/animation/examples/][example of the animation package]] into an
+  Animint. Do not do [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][one of the examples that has already been
+  ported]]. Post a link to your result on the [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports of animation
+  examples]] page on the Animint wiki.
+  - look at source code of one of the animation package functions
+    e.g. grad.desc() for a demonstration of the gradient descent
+    algorithm. Translate the for loops and plot() calls into code that
+    generates data.frames. In the grad.desc() example, there should be
+    one data.frame for the contour lines, one for the arrows, and one
+    for the values of the objective/gradient at each iteration.
+  - Use the data.frames to make some ggplots. In the grad.desc()
+    example, there should be one ggplot with a =geom_contour= and a
+    =geom_path=, and another ggplot with a =geom_line= that shows
+    objective or gradient value versus iteration, and a
+    =geom_tallrect= in the background for selecting the iteration
+    number.
+  - Make a list of ggplots and pass that to animint2dir. For the
+    grad.desc() example the plot list should be something like
+    list(contour=ggplot(), objective=ggplot(),
+    time=list(variable="iteration", ms=2000)).
+- Medium-hard: first [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch05-sharing.html#gallery][read about how to create a new gallery]], then
+  create one that organizes all of the data viz from the
+  [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports
+  of animation examples]] page.
+- Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint
+  visualizations. Fork animint and add a renderer test (using
+  animint2HTML) to tests/testthat/test-renderer3-YOUR-TEST.R, then
+  send us a Pull Request. Upload a screencast to youtube that shows
+  you executing your test from the R command line (make sure to show
+  two windows, a remote-controlled browser window rendering the data
+  viz, and the R script/terminal that executes the test code).
+
+** Solutions of tests
+
+Contributors, please post a link to your test results here.
+- Tushar Banik, [[https://tushar98644.github.io/Animint2_Tests][Solution]], [[https://github.com/Tushar98644/Animint2_Tests][Github Profile]]
+- Nhi N. Truong, [[https://github.com/nhintruong][Github Profile]], [[https://github.com/nhintruong/GSoC-2024-R][Solution]]
+- Vatsal Rajput, [[https://github.com/Vatsal-Rajput][Github Profile]], [[https://github.com/Vatsal-Rajput/Animint2Test][MediumTestSolution]]
