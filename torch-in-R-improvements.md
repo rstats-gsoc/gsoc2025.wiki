@@ -1,7 +1,8 @@
 ## Background
 
-torch is a popular package for machine learning, but R support is
-missing some features compared to python.
+torch is a popular package for machine learning, and specifically
+torchvision provides direct access to computer-vision models and 
+datasets, but R support is missing some features compared to python.
 
 ## Related work
 
@@ -11,7 +12,9 @@ difficult to install, compared to torch (uses C/C++ code).
 ## Details of your coding project
 
 * Implement all of the torchvision data sets: https://github.com/mlverse/torchvision/issues/104
-* TODO what else?
+* Implement torchvision models reaching 4 new computer-vision tasks: 
+ - Object Detection model like FasterRCNN : https://github.com/mlverse/torchvision/issues/54#issuecomment-885201975
+ - Semantic segmentation model like 
 
 ## Expected impact
 
