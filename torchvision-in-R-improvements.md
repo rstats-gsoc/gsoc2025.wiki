@@ -12,7 +12,7 @@ difficult to install, compared to torch (uses C/C++ code).
 ## Details of your coding project
 
 * Implement all of the torchvision data sets: https://github.com/mlverse/torchvision/issues/104
-* Implement torchvision models covering 4 new computer-vision tasks: 
+* Implement torchvision models covering 5 new computer-vision tasks: 
    - Object Detection model like FasterRCNN : https://github.com/mlverse/torchvision/issues/54#issuecomment-885201975 and [SSD](https://pytorch.org/vision/stable/models/ssd.html)
    - Instance Segmentation model like [Mask R-CNN](https://pytorch.org/vision/stable/models/mask_rcnn.html)
    - Keypoint Detection model like [Keypoint R-CNN](https://pytorch.org/vision/stable/models/keypoint_rcnn.html)
