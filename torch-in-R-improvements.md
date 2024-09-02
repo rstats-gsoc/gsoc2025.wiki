@@ -12,20 +12,24 @@ difficult to install, compared to torch (uses C/C++ code).
 ## Details of your coding project
 
 * Implement all of the torchvision data sets: https://github.com/mlverse/torchvision/issues/104
-* Implement torchvision models reaching 4 new computer-vision tasks: 
- - Object Detection model like FasterRCNN : https://github.com/mlverse/torchvision/issues/54#issuecomment-885201975
- - Semantic segmentation model like 
+* Implement torchvision models covering 4 new computer-vision tasks: 
+   - Object Detection model like FasterRCNN : https://github.com/mlverse/torchvision/issues/54#issuecomment-885201975 and [SSD](https://pytorch.org/vision/stable/models/ssd.html)
+   - Instance Segmentation model like [Mask R-CNN](https://pytorch.org/vision/stable/models/mask_rcnn.html)
+   - Keypoint Detection model like [Keypoint R-CNN](https://pytorch.org/vision/stable/models/keypoint_rcnn.html)
+   - Semantic segmentation model like [FCN](https://pytorch.org/vision/stable/models/fcn.html)
+   - Quantized models providing low footprint image embedding like [Quantized ResNet](https://pytorch.org/vision/stable/models/resnet_quant.html)
 
 ## Expected impact
 
-Torch is extremely popular so this project could have a large impact.
+Torch and torchvision are extremely popular so this project could have a large impact.
 
 ## Mentors
 
 Contributors, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: TODO
+- EVALUATING MENTOR: Christophe Regouby <christophe.regouby@free.fr> is the maintainer
+  of one of the packages in the torch ecosystem, and contributor to many R packages. 
 - Toby Hocking <toby.hocking@r-project.org> is the author of numerous
   R packages, and has been mentor/admin for R-GSOC since 2013.
 
