@@ -37,6 +37,7 @@ this page, then contact the following mentors:
 - Toby Dylan Hocking @tdhock
 - Anirban Chetia @Anirban166
 - Doris Amoakohene @DorisAmoakohene
+- Joshua Wu @joshhwuu
 
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
