@@ -1,6 +1,10 @@
 Welcome to the R-GSOC wiki, which will be the central hub of
 information about the R Project participation in the Google Summer of
-Code (GSoC). Administrators are Toby Dylan Hocking
+Code (GSoC). 
+
+The goal of R in GSOC is to train people how to write R packages, including new packages, and contributing to existing packages.
+
+Administrators are Toby Dylan Hocking
 <toby.hocking@r-project.org>, Brian Peterson
 <brian.peterson@r-project.org>, Vijay Barve <vijay.barve@gmail.com>, Narayani Barve <TODO>.
 Everyone who wants to participate in Google Summer of Code
