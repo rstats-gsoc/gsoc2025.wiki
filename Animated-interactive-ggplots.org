@@ -163,6 +163,4 @@ be selected.
 ** Solutions of tests
 
 Contributors, please post a link to your test results here.
-- Tushar Banik, [[https://tushar98644.github.io/Animint2_Tests][Solution]], [[https://github.com/Tushar98644/Animint2_Tests][Github Profile]]
-- Nhi N. Truong, [[https://github.com/nhintruong][Github Profile]], [[https://github.com/nhintruong/GSoC-2024-R][Solution]]
-- Vatsal Rajput, [[https://github.com/Vatsal-Rajput][Github Profile]], [[https://github.com/Vatsal-Rajput/Animint2Test][MediumTestSolution]]
+- Your name, your solution here
