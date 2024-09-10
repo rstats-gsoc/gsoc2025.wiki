@@ -1,3 +1,5 @@
+NOTE: This application info is no longer necessary to re-enter every year, since the new system adoption in ~2022
+
 * Application
 
 ** Why does your org want to participate in Google Summer of Code?
