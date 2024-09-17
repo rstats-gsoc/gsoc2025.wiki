@@ -75,7 +75,7 @@ animint2 in order to
   clicked, we show bullet points that list what interactions are
   possible with this plot. One bullet point per clickSelects. For
   example, "Click point to select country" or "Click rect to select
-  year." And/or use driver.js to make a guided tour of possible interactions, https://github.com/animint/animint2/issues/150
+  year." And/or use [[https://github.com/animint/animint2/issues/150][driver.js]] to make a guided tour of possible interactions.
 
 An ideal contributor project will also plan to write some tests and
 documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]). 
@@ -90,7 +90,7 @@ documentation ([[https://animint.github.io/animint2/articles/animint2.html][vign
   computations are done in the compiler but there are some
   limitations, so it would be preferable to move the computations to
   the renderer. See issue, [[https://github.com/animint/animint2/issues/48][move scale range calculation to renderer]].
-- fixing any of the other issues, https://github.com/tdhock/animint2/issues
+- fixing any of the [[https://github.com/tdhock/animint2/issues][other issues]].
 
 Any other ideas for improving Animint are welcome, as long as they can
 fit in the 3-month coding time frame.
