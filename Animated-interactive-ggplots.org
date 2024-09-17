@@ -24,15 +24,15 @@ packages that provide interactivity and/or animation are
   [[http://yihui.name/animation/][animation]]/[[https://github.com/tdhock/gganim][gganim]]/[[https://github.com/thomasp85/gganimate][gganimate]]/[[https://www.plotteus.dev/docs/introduction][plotteus]] (animint2 provides interactions
   other than moving forward/back in time).
 - Some interactions with non-animated linked plots can be done with
-  the [[https://github.com/ggobi/cranvas/wiki][qtbase, qtpaint, and cranvas packages]] (animint2 provides
+  the [[https://github.com/ggobi/cranvas/wiki][qtbase, qtpaint, and cranvas packages]] (no longer maintained, animint2 provides
   animation and showSelected).
-- Linked plots in the web are possible using [[http://www.omegahat.org/SVGAnnotation/SVGAnnotationPaper/SVGAnnotationPaper.html][SVGAnnotation]] or [[http://sjp.co.nz/projects/gridsvg/][gridSVG]]
+- Linked plots in the web are possible using [[http://www.omegahat.org/SVGAnnotation/SVGAnnotationPaper/SVGAnnotationPaper.html][SVGAnnotation]] (no longer maintained) or [[http://sjp.co.nz/projects/gridsvg/][gridSVG]]
   but using these to create such a visualization requires knowledge of
   Javascript (animint2 designers write only R/ggplot2 code). 
 - The [[https://r-forge.r-project.org/scm/viewvc.php/pkg/?root=svgmaps][svgmaps]] package defines interactivity (hrefs, tooltips) in R
   code using igeoms, and exports SVG plots using gridSVG, but does not
   support showing/hiding data subsets (animint2 does). 
-- The [[https://github.com/rstudio/ggvis][ggvis]] package defines a grammar of interactive graphics that
+- The [[https://github.com/rstudio/ggvis][ggvis]] (dormant/archived) package defines a grammar of interactive graphics that
   relies on [[https://github.com/rstudio/shiny][shiny]]'s reactivity model for most of its interactive
   capabilities (animint2 does not need a shiny server). Like
   [[https://github.com/vegawidget/vegawidget][vegawidget]]/[[https://github.com/hrbrmstr/vegalite][vegalite]] it uses [[https://github.com/trifacta/vega][Vega]] but does not support the
@@ -43,7 +43,7 @@ packages that provide interactivity and/or animation are
 - [[https://github.com/great-northern-diver/loon][loon]] provides interactive graphics using the tcltk R package, and is
   great for exploratory graphics, but does not support the interactive
   clickSelects/showSelected keywords (animint2 does).
-- [[http://cran.r-project.org/web/packages/RIGHT/][RIGHT]] and [[http://dc-js.github.io/dc.js/][DC]] implement interactive plots for some specific plot
+- [[http://cran.r-project.org/web/packages/RIGHT/][RIGHT]] (archived), [[https://www.htmlwidgets.org/][htmlwidgets]], and [[http://dc-js.github.io/dc.js/][DC]] (JavaScript not R) implement interactive plots for some specific plot
   types (animint2 uses the multi-layered grammar of graphics so is not
   limited to pre-defined plot types).
 For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2018.1513367?journalCode=ucgs20][The animint JCGS paper by Sievert et al
