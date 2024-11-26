@@ -55,11 +55,9 @@ For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/
 The goal of this GSOC project is to implement new features for
 animint2 in order to
 
-- [[https://github.com/animint/animint2/issues/115][layout ggplots in a HTML table]], using rowspan and colspan so that,
+- [[https://github.com/animint/animint2/pull/153][layout ggplots in a HTML table]], using rowspan and colspan so that,
   for example, one plot can be rendered to the left of two plots
   stacked on top of each other.
-- make it possible to do more kinds of interactive data visualization
-  (see below for specific ideas), and
 - port the [[https://rcdata.nau.edu/genomic-ml/animint-gallery/][gallery from the NAU rcdata server]] (~50 data viz with links
   to R source code), to [[https://animint.github.io/gallery/][the new GitHub Pages gallery]]. 
   This builds on previous work by Nhi Truong in GSOC'24, see related issues/PRs: 
@@ -75,16 +73,15 @@ animint2 in order to
   clicked, we show bullet points that list what interactions are
   possible with this plot. One bullet point per clickSelects. For
   example, "Click point to select country" or "Click rect to select
-  year." And/or use [[https://github.com/animint/animint2/issues/150][driver.js]] to make a guided tour of possible interactions.
+  year."  use [[https://github.com/animint/animint2/pull/164][driver.js]] to make a guided tour of possible interactions.
+- animint(video="http://...") shows link to youtube video which shows typical interactions
+- create video for each viz in gallery, then redo each viz, adding video link to each one.
 
 An ideal contributor project will also plan to write some tests and
 documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]). 
 - tests and bugfix for =geom_abline= which does not render correctly
   in some situations, for example Kernel space features plot on
   [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch12-SVM.html][Ch12-SVM]] in Animint2 Manual.
-- Currently, display of selection state can be configured via
-  alpha_off/color_off/fill_off params, but would be nice to generalize this
-  to other params (size, etc), and [[https://github.com/animint/animint2/issues/110][emit helpful error messages]].
 - Previously Faizan implemented updating of axes/legends after
   changing the currently displayed data subset. Currently the
   computations are done in the compiler but there are some
