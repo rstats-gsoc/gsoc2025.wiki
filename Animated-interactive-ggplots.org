@@ -154,7 +154,7 @@ be selected.
   of animation examples]] page.
 - Hard: write a [[https://github.com/tdhock/animint/wiki/Testing][testthat unit test]] based on one of your Animint
   visualizations. Fork animint and add a renderer test (using
-  animint2HTML) to tests/testthat/test-renderer3-YOUR-TEST.R, then
+  animint2HTML) to tests/testthat/test-renderer-YOUR-TEST.R, then
   send us a Pull Request. Upload a screencast to youtube that shows
   you executing your test from the R command line (make sure to show
   two windows, a remote-controlled browser window rendering the data
