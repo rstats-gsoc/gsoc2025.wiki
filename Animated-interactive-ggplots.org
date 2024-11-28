@@ -74,8 +74,7 @@ animint2 in order to
   possible with this plot. One bullet point per clickSelects. For
   example, "Click point to select country" or "Click rect to select
   year."  use [[https://github.com/animint/animint2/pull/164][driver.js]] to make a guided tour of possible interactions.
-- animint(video="http://...") shows link to youtube video which shows typical interactions
-- create video for each viz in gallery, then redo each viz, adding video link to each one.
+- animint(video="http://...") shows link to youtube video which shows typical interactions. create video for each viz in gallery, then redo each viz, adding video link to each one. https://tdhock.github.io/2024-11-27-decision-tree-spam/
 
 An ideal contributor project will also plan to write some tests and
 documentation ([[https://animint.github.io/animint2/articles/animint2.html][vignette]], [[https://animint.github.io/animint2/][web page]], [[http://kferris10.github.io/AnimintBlog/][blog example 1]], [[https://faye-yufan.github.io/gsoc22-animint/2023-11-04-gsoc23-summary/][blog example 2]]). 
