@@ -46,6 +46,7 @@ packages that provide interactivity and/or animation are
 - [[http://cran.r-project.org/web/packages/RIGHT/][RIGHT]] (archived), [[https://www.htmlwidgets.org/][htmlwidgets]], and [[http://dc-js.github.io/dc.js/][DC]] (JavaScript not R) implement interactive plots for some specific plot
   types (animint2 uses the multi-layered grammar of graphics so is not
   limited to pre-defined plot types).
+- [[https://www.tableau.com/][Tableau]], [[https://app.powerbi.com][PowerBI]], and [[https://superset.apache.org/][Superset]] have interactive visualizations/dashboards with pre-defined chart types (not multi-layer). In contrast animint2 has multiple layers, each with specific interactions.
 For even more related work see [[https://amstat.tandfonline.com/doi/abs/10.1080/10618600.2018.1513367?journalCode=ucgs20][The animint JCGS paper by Sievert et al
 (2018)]], the [[http://cran.r-project.org/web/views/Graphics.html][Graphics]] and [[http://cran.r-project.org/web/views/WebTechnologies.html][Web technologies]] task views on CRAN, and
 [[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis Group]].
