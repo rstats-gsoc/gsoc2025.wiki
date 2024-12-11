@@ -39,7 +39,7 @@ Make modifications to [this workflow](https://github.com/Anirban166/Autocomment-
 - Update the [step](https://github.com/Anirban166/Autocomment-atime-results/blob/0ad294a6846520e0aef095026c69b60bc0847d63/action.yml#L47) which includes installation of the different R package versions via `atime` to include the artifact download logic with appropriate branching (which involves changes in `atime` code as well).
 - Modify the 'Upload results' [step](https://github.com/Anirban166/Autocomment-atime-results/blob/0ad294a6846520e0aef095026c69b60bc0847d63/action.yml#L57) to save newly compiled historical versions.
 
-Finally, ensure that the current set of [tests](https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R) all use cached versions of `data.table` and estimate the total version count this optimization can support (mileage would vary based on how 'minified' each version is in terms of size) keeping in mind the usage limit for the free tier of GitHub Actions (500 MB and 2k minutes/month at present).
+Finally, ensure that the current set of [tests](https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R) with historical references use cached versions of `data.table` and estimate the total version count this optimization can support (mileage would vary based on how 'minified' each version is in terms of size) keeping in mind the usage limit for the free tier of GitHub Actions (500 MB and 2k minutes/month at present).
 
 ## Expected impact
 
