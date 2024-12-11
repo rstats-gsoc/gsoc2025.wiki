@@ -12,6 +12,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]       | 350        | Need contributor | Dean Markwick, TD Hocking | ?                |
 | [[data.table]]                          | 175 or 350 | Need contributor | TD Hocking, TODO          | C                |
 | [[torchvision in R improvements]]             | 175 or 350 | Need contributor | TD Hocking, TODO          | C++              |
+| [[Optimizing a performance testing workflow by reusing minified R package versions between CI runs]] | 175 | Need contributor | TD Hocking, Ani | Shell |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
