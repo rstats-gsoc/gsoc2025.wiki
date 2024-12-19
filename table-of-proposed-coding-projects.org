@@ -7,7 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                            | Hours      | Status/Results   | Mentors                   | Non-R languages? |
 |-------------------------------------+------------+------------------+---------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]          |            |                  |                           |                  |
-| [[Animated interactive ggplots]]        | 175 or 350 | Need contributor | TD Hocking, TODO          | JavaScript       |
+| [[Animated interactive ggplots]]        | 175 or 350 | Need contributor | TD Hocking, Y Fei | JavaScript       |
 | [[Time-dependent constraints in gfpop]] | 350        | Need contributor | V Runge, G Romano         | C++              |
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]       | 350        | Need contributor | Dean Markwick, TD Hocking | ?                |
 | [[data.table]]                          | 175 or 350 | Need contributor | TD Hocking, A Chetia | C                |
