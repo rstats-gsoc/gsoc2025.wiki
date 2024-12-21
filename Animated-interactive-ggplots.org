@@ -161,4 +161,4 @@ be selected.
 
 Contributors, please post a link to your test results here.
 - Your name, your solution here
-- Tarun Choudhary, [[https://github.com/busttech/test-solutions-of-animint][Easy]]           ,  [[https://github.com/busttech/test-solutions-of-animint][Medium-test-Solution]]       , [[https://github.com/animint/animint2/pull/176][Hard-test-Solution]]
+- Tarun Choudhary, [[https://github.com/busttech/test-solutions-of-animint][Easy]]           ,  [[https://github.com/busttech/test-solutions-of-animint][Medium-test-Solution]]       , [[https://github.com/busttech/test-solutions-of-animint][Medium-Hard-test-Solution]]       , [[https://github.com/animint/animint2/pull/176][Hard-test-Solution]]
