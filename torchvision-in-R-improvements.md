@@ -49,4 +49,4 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
--Prateek Kumar, [Prateek0xeo](https://github.com/Prateek0xeo), [TEST RESULTS](https://github.com/Prateek0xeo/gsoc25)
+- Prateek Kumar, [Prateek0xeo](https://github.com/Prateek0xeo), [TEST RESULTS](https://github.com/Prateek0xeo/gsoc25)
