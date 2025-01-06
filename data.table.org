@@ -42,5 +42,5 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-1. YOUR INFO HERE
+1. Vinit Thakur(venom1204) ,#6665,link to PR #6678(merged)
 
