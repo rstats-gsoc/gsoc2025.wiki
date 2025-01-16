@@ -8,6 +8,8 @@ This action utilizes the [`atime`](https://github.com/tdhock/atime) package to e
 
 Currently, the GHA rebuilds and reinstalls these numerous versions of `data.table` for each job run, which consumes a considerable amount of time and CI resources. By optimizing this workflow along the lines of the main idea posted in [#6528](https://github.com/Rdatatable/data.table/issues/6528) (which is to cache the versions that are the same for every PR, or to avoid the reinstallation of the historical `data.table` versions), substantial time efficiency or speedups in job runs can be achieved. Time savings would be proportional to the number of reusable versions, and the more lightweight these historical versions are in size, the more we can fit in within the limits of usage for the [free tier](https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions#included-storage-and-minutes).
 
+Additionally, it would be favourable to have the GHA support PRs originating from forks.
+
 ## Related work
 
 - **Caching CI Artifacts**: Several GitHub projects leverage artifact caching to avoid redundant computations. For example:
@@ -18,7 +20,10 @@ Currently, the GHA rebuilds and reinstalls these numerous versions of `data.tabl
   - Using `--no-manual` and `--no-build-vignettes` flags during `R CMD INSTALL` to skip non-essential build steps.
   - Excluding documentation and tests during package building for deployment-focused workflows.
 
-The goal is to incorporate these two fundamental strategies to reduce CI time by reusing simplified historical versions of `data.table`.
+The main goal is to incorporate these two fundamental strategies to reduce CI time by reusing simplified historical versions of `data.table`.
+
+- **Supporting all forks**: Handling workflows for forked repositories often involves using `pull_request_target` events or selectively disabling steps that rely on sensitive data. Following best practices outlined in similar workflows is an option. For example: 
+  - [bencher.dev](https://bencher.dev/docs/how-to/github-actions/#pull-requests-from-forks) provides discussion on adapting actions to support forks.
 
 ## Details of your coding project
 
@@ -41,9 +46,13 @@ Make modifications to [this workflow](https://github.com/Anirban166/Autocomment-
 
 Finally, ensure that the current set of [tests](https://github.com/Rdatatable/data.table/blob/master/.ci/atime/tests.R) with historical references use cached versions of `data.table` and estimate the total version count this optimization can support (mileage would vary based on how 'minified' each version is in terms of size) keeping in mind the usage limit for the free tier of GitHub Actions (500 MB and 2k minutes/month at present).
 
+**PRs from forks**
+
+Adapt the workflow to securely handle PRs from forks. For example, making use of `pull_request_target` events to allow access to repository secrets for testing while avoiding exposure to untrusted code, disabling or modifying artifact upload steps to avoid conflicts or unauthorized access, and clearly documenting how contributors can trigger/debug workflows on forked repositories.
+
 ## Expected impact
 
-It should yield immediately visible benefits in terms of conserving the CI runtime for `data.table` on GitHub-hosted runners. Subsequently, this enables developers and contributors to iterate more quickly given the faster feedback loops on PRs.
+It should yield immediately visible benefits in terms of conserving the CI runtime for `data.table` on GitHub-hosted runners. Subsequently, this enables developers and contributors to iterate more quickly given the faster feedback loops on PRs. And by enabling support for PRs from forks, it will allow collaboration across a broader community of contributors (not restricted to project members).
 
 ## Mentors
 
@@ -70,6 +79,7 @@ Contributors, please do one or more of the following tests before contacting the
 1. Incorporate the steps you took to create the workflow for the 'Medium' test.
 2. Log the time taken to use the precompiled artifacts (would be nice to numerically compare the difference in time with this feature versus without or when building from source) and the disk space utilized by the downloaded artifacts. Additionally, if you can think of any other useful metrics, feel free to include them with your rationale.
 3. Simulate some CI runs to observe the caching in effect and document gains.
+4. Make the workflow work with PRs from any contributor's fork. (Optional)
 
 - Bonus points - Beyond minimizing packages and caching artifacts, identify one additional optimization that could further improve the performance of this workflow and share a working proof of concept. Make sure to provide links to the configured workflow and PRs demonstrating results.
 
