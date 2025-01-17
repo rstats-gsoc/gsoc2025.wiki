@@ -25,15 +25,15 @@ In short, each contributor selected for a GSoC project will get paid to work on 
 See: [[table of proposed coding projects]]
 ** Status and Timeline
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: 
-| When   | What                                                        |
-|--------+-------------------------------------------------------------|
-| X Feb  | Org app deadline                                            |
-| X Feb  | Orgs announced; Begin telling potential students about GSOC |
-| X Apr  | Contributor application deadline                            |
-| X Apr  | Proposal Rankings due                                       |
-| X May  | Bonding period                                              |
-| X May  | Coding begins                                               |
-| X July | Mentors submit Midterm evals                                |
-| X Sep  | Mentors submit Final evals                                  |
-| X Nov  | Extended deadline final evals due (not recommended)         |
+| When    | What                                                        |
+|---------+-------------------------------------------------------------|
+| 11 Feb  | Org app deadline                                            |
+| 27 Feb  | Orgs announced; Begin telling potential students about GSOC |
+| 8 Apr   | Contributor application deadline                            |
+| 29 Apr  | Proposal Rankings due                                       |
+| 8 May   | Bonding period                                              |
+| 2 June  | Coding begins                                               |
+| 18 July | Mentors submit Midterm evals                                |
+| 1-8 Sep | Mentors submit Final evals                                  |
+| 17 Nov  | Extended deadline final evals due (not recommended)         |
 
