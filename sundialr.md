@@ -1,3 +1,3 @@
-# Background
+## Background
 
-# Related Work
+## Related Work
