@@ -59,7 +59,8 @@ It should yield immediately visible benefits in terms of conserving the CI runti
 Contributors, please contact the mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTORS: Toby Hocking [toby.hocking@r-project.org](mailto:toby.hocking@r-project.org), Anirban Chetia [ac4743@nau.edu](mailto:ac4743@nau.edu)
+- EVALUATING MENTOR: Anirban Chetia [ac4743@nau.edu](mailto:ac4743@nau.edu)
+- Other mentors: Toby Hocking [toby.hocking@r-project.org](mailto:toby.hocking@r-project.org)
 
 ## Tests
 
