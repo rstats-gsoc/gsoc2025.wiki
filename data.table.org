@@ -42,5 +42,5 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-1) venom1204	#6665	#6678 (merged)
+1) venom1204         | [#6665](https://github.com/Rdatatable/data.table/issues/6665) | [#6678](https://github.com/Rdatatable/data.table/pull/6678) (merged) |
 
