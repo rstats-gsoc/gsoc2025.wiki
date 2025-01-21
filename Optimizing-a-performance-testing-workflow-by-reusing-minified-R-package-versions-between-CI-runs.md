@@ -90,3 +90,4 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 - Sagnik Mandal , https://github.com/criticic , [EASY](https://github.com/criticic/r-testing-workflow-task/blob/master/.github/scripts/minify.sh) , [MEDIUM](https://github.com/criticic/r-testing-workflow-task/blob/master/.github/workflows/minify.yaml)
+-Priyanshu Yadav ,https://github.com/tech0priyanshu ,[EASY](https://github.com/tech0priyanshu/r-package-ci-optimization)
