@@ -1,7 +1,6 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Explain the motivation for your coding project. What problem would it solve?
 
 ## Related work
 
