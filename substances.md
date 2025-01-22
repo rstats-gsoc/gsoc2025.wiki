@@ -2,7 +2,7 @@
 
 The R package [units](https://cran.r-project.org/package=units) implements support for measurement units in R vectors, matrices and arrays, enabling automatic propagation, conversion, derivation and simplification of units, and promoting correctness by raising errors in case of unit incompatibility. It uses the UNIDATA [udunits](https://www.unidata.ucar.edu/software/udunits/) library and unit database for unit compatibility checking and conversion. See the R Journal [paper](https://r-quantities.github.io/units/articles/measurement_units_in_R.html) for further details.
 
-[TODO: @billdenney: How units comes short for certain applications and the need for the `substances` package] See [this discussion](https://github.com/r-quantities/substances/issues/1) for further details.
+the `units` package covers the need for standard unit conversions, and it enables one-off custom conversions. What is needed and outside the scope of the `units` package is an ability to convert units for specific substances. One example is that mass to molar conversions are not available (for example one mole of water is 18.02 grams). A more complex example is that atypical units used in medical laboratories are not handled; the blood measurement of alanine aminotransferase has two types of units that are both nonstandard (U/L; ukat/L). See [this discussion](https://github.com/r-quantities/substances/issues/1) for further details.
 
 ## Related work
 
@@ -27,7 +27,9 @@ This project is about the development of a new R package called [substances](htt
 
 ## Expected impact
 
-[TODO: @billdenney: Fields of application]
+The new `substances` library can have an impact in any field of science where unit conversions either between nonstandard units or between units that do not have a universally-defined conversion. Examples include medical unit conversions between conventional and SI units, scientific modeling where mass-molar or other unit conversions may help.
+
+An initial impact will be within the `PKNCA` R package to allow mass-to-molar conversion for medicines.
 
 ## Mentors
 
