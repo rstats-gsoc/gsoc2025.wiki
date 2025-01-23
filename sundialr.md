@@ -23,6 +23,8 @@ Satyaprakash Nayak - https://github.com/sn248
 
 I have extensive experience in developing R packages with complex build systems.
 
+I am experienced drug development researcher with more than a decade of experience in R. More about me can be found at my [LinkedIn page](https://www.linkedin.com/in/satyaprakashnayak).
+
 ## Tests
 
 Contributors, please provide some examples of your R package development and C++ skills and `sundialr` package extensively uses `Rcpp` which requires knowledge of `C++`.
