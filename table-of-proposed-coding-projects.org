@@ -11,6 +11,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Time-dependent constraints in gfpop]] | 350        | Need contributor | V Runge, G Romano         | C++              |
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]       | 350        | Need contributor | Dean Markwick, TD Hocking | ?                |
 | [[data.table]]                          | 175 or 350 | Need contributor | TD Hocking, A Chetia | C                |
+| [[sundialr]]                          | 175 or 350 | Need contributor | S Nayak | C/C++                |
 | [[torchvision in R improvements]]             | 175 or 350 | Need contributor | C Regouby, TD Hocking | C++              |
 | [[Optimizing a performance testing workflow by reusing minified R package versions between CI runs]] | 175 | Need contributor | TD Hocking, Ani | Shell |
 
