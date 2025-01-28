@@ -42,5 +42,5 @@ this page, then contact the following mentors:
 Potential contributor test results (to edit)
 - Contributor Name, link to issue, link to PR
 
-1) venom1204    [[https://github.com/Rdatatable/data.table/issues/6665][link to issue]]  [[https://github.com/Rdatatable/data.table/pull/6678][link to pr]]
+1) venom1204    [[https://github.com/Rdatatable/data.table/issues/6665][issue1]]  [[https://github.com/Rdatatable/data.table/pull/6678][pr for issue1]],[[https://github.com/Rdatatable/data.table/issues/6556][issue2]][[https://github.com/Rdatatable/data.table/pull/6713][pr for issue2]]
 
