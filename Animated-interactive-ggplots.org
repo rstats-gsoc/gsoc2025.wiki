@@ -37,12 +37,22 @@ packages that provide interactivity and/or animation are
   capabilities (animint2 does not need a shiny server). Like
   [[https://github.com/vegawidget/vegawidget][vegawidget]]/[[https://github.com/hrbrmstr/vegalite][vegalite]] it uses [[https://github.com/trifacta/vega][Vega]] but does not support the
   interactive clickSelects/showSelected keywords (animint2 does).
-- [[https://plotly-r.com/client-side-linking.html][plotly]] and [[https://www.ardata.fr/ggiraph-book/examples.html][ggiraph]] support some client-only interactions (without a
-  shiny server), and also usage with a shiny server (calculate
-  something based on what data points the user selected), but does not
-  support the interactive clickSelects/showSelected keywords (animint2
-  does), and sometimes requires the R coder to write JavaScript/CSS
-  (animint2 R ggplot API does not require writing JavaScript/CSS).
+- [[https://plotly-r.com/client-side-linking.html][plotly]] and [[https://www.ardata.fr/ggiraph-book/examples.html][ggiraph]] support
+  - some client-only interactions (without a shiny server, like animint2),
+  - usage with a shiny server (calculate something based on what data points the user selected, animint2 does not support this),
+  - different APIs for interaction (not as simple/powerful as the
+    clickSelects/showSelected keywords supported by animint2). For
+    example plotly uses highlight/filter events which are compatible
+    with other htmlwidgets (animint2 is not compatible with
+    htmlwidgets).
+  - customization via writing JavaScript/CSS (animint2 R ggplot API
+    does not require writing JavaScript/CSS).
+  - mostly interacting with a single plot (animint2 emphasizes
+    interactions between multiple different plots linked together via
+    selection variables = common column names/values across data
+    sets). Although there are some documented uses of plotly with
+    multiple linked plots (for example see [[https://plotly-r.com/client-side-linking][Client-side linking chapter
+    of plotly book]]).
 - [[https://github.com/great-northern-diver/loon][loon]] provides interactive graphics using the tcltk R package, and is
   great for exploratory graphics, but does not support the interactive
   clickSelects/showSelected keywords (animint2 does).
