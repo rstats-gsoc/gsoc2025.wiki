@@ -37,9 +37,12 @@ packages that provide interactivity and/or animation are
   capabilities (animint2 does not need a shiny server). Like
   [[https://github.com/vegawidget/vegawidget][vegawidget]]/[[https://github.com/hrbrmstr/vegalite][vegalite]] it uses [[https://github.com/trifacta/vega][Vega]] but does not support the
   interactive clickSelects/showSelected keywords (animint2 does).
-- [[https://plotly-r.com/client-side-linking.html][plotly]] supports client-side interactions without a shiny server, but
-  does not support the interactive clickSelects/showSelected keywords
-  (animint2 does).
+- [[https://plotly-r.com/client-side-linking.html][plotly]] and [[https://www.ardata.fr/ggiraph-book/examples.html][ggiraph]] support some client-only interactions (without a
+  shiny server), and also usage with a shiny server (calculate
+  something based on what data points the user selected), but does not
+  support the interactive clickSelects/showSelected keywords (animint2
+  does), and sometimes requires the R coder to write JavaScript/CSS
+  (animint2 R ggplot API does not require writing JavaScript/CSS).
 - [[https://github.com/great-northern-diver/loon][loon]] provides interactive graphics using the tcltk R package, and is
   great for exploratory graphics, but does not support the interactive
   clickSelects/showSelected keywords (animint2 does).
