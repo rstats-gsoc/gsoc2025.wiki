@@ -15,6 +15,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[r2sbml-(An-interface-to-SBML-in-R)]]                | 175 or 350 | Need contributor | S Nayak | C/C++                |
 | [[torchvision in R improvements]]             | 175 or 350 | Need contributor | C Regouby, TD Hocking | C++              |
 | [[Optimizing a performance testing workflow by reusing minified R package versions between CI runs]] | 175 | Need contributor | TD Hocking, Ani | Shell |
+| [[Updates in VedicDateTime R Package]]          | 350           | Need contributor                  | ND Bokde, A Gupta                          |                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
