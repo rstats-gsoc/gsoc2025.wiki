@@ -28,3 +28,7 @@ I am an experienced drug development researcher with more than a decade of exper
 ## Tests
 
 Contributors, please provide some examples of your R package development and C++ skills and `sundialr` package extensively uses `Rcpp` which requires knowledge of `C++`.
+
+## Solution of Test
+
+- Dev Goel, [Solution](https://github.com/corsairier/sundialr/tree/gsoc_task)
