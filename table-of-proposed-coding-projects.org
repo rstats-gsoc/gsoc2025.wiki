@@ -18,6 +18,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Updates in VedicDateTime R Package]]          | 350           | Need contributor                  | ND Bokde, A Gupta                          |                  |
 | [[imputeTestbench for multivariate time series]]          | 350           | Need contributor                  | A Gupta, ND Bokde                          |                  |
 | [[DBmaps R Package Development]]          | 175           | Need contributor                  | D Shilane, TD Hocking                          |                  |
+| [[grepreaper R Package Development]]          | 175           | Need contributor                  | D Shilane, TD Hocking                          |  grep                |
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
 has yet contacted mentors should be listed as 'need contributor'.
