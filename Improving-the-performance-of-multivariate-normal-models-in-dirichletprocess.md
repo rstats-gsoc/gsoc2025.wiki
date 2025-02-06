@@ -39,8 +39,10 @@ Better performance also helps the environment, reducing the amount of CPU cycles
 ## Mentors
 
 
-- EVALUATING MENTOR: Dean Markwick <dean.markwick@talk21.com>. Finance quant, experienced in Bayesian statistics. 
+- EVALUATING MENTOR: ???
 - Other Dev: Toby Hocking <toby.hocking@r-project.org> 
+- Maybe Mentor: Dean Markwick <dean.markwick@talk21.com>. Finance quant, experienced in Bayesian statistics. 
+- IMPORTANT: Potential students would need to email Dean or one of the other authors (Gordon J. Ross [aut], Dean Markwick [aut, cre], Kees Mulder ORCID iD [ctb], Giovanni Sighinolfi [ctb], Filippo Fiocchi [ctb]) to see if one of them could be the main/evaluating mentor.
 
 ## Tests
 
