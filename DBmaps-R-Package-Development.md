@@ -55,4 +55,7 @@ Contributors, please post a link to your test results here.
 
     EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 
+1. Sagar Udasi, [GitHub Profile](https://github.com/I-am-Sagar), [Test Results](https://github.com/I-am-Sagar/DBmaps/blob/main/task_report.md)
+
+
 Please do not edit this footer! Instead click Edit button in upper right.
