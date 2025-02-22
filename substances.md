@@ -64,3 +64,7 @@ make them specific for your project.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+
+1. Aarya Pandey, [GitHub Profile](https://github.com/geeky33), [Test Results](https://github.com/geeky33/substances/blob/master/gsoc_tasks.md)
+
+Please do not edit this footer! Instead click Edit button in upper right.
