@@ -37,7 +37,7 @@ packages that provide interactivity and/or animation are
   capabilities (animint2 does not need a shiny server). Like
   [[https://github.com/vegawidget/vegawidget][vegawidget]]/[[https://github.com/hrbrmstr/vegalite][vegalite]] in R and [[https://altair-viz.github.io/][Vega-Altair]] in Python, it uses [[https://github.com/trifacta/vega][Vega]] but does not support the
   interactive clickSelects/showSelected keywords (animint2 does).
-- Interlinked plots are supported by [[https://holoviz.org/tutorial/Interlinked_Plots.html][Holiviz]]
+- Interlinked plots are supported by [[https://holoviz.org/tutorial/Interlinked_Plots.html][Holiviz]], but "not all interactivity will work" when sharing on the web (local python required).
 - [[https://plotly-r.com/client-side-linking.html][plotly]] and [[https://www.ardata.fr/ggiraph-book/examples.html][ggiraph]] support
   - some client-only interactions (without a shiny server, like animint2),
   - usage with a shiny server (calculate something based on what data points the user selected, animint2 does not support this),
