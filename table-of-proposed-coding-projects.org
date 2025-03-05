@@ -19,7 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[imputeTestbench for multivariate time series]]          | 350           | Need contributor                  | A Gupta, ND Bokde                          |                  |
 | [[DBmaps R Package Development]]          | 175           | Need contributor                  | D Shilane, TD Hocking                          |                  |
 | [[grepreaper R Package Development]]          | 175           | Need contributor                  | D Shilane, TD Hocking                          |  grep                |
-| [[spinebil:-Package-to-provide-diagnostics-for-projection-pursuit]] | 350 | Need contributor | D Cook, J Leung, U Laa | |
+| [[spinebil: Package to provide diagnostics for projection pursuit]] | 350 | Need contributor | D Cook, J Leung, U Laa | |
 | [[improvements to the R mixed model ecosystem]] | 175 or 350 | Writeup in progress | B Bolker, ? |  possibly some C++ |
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
