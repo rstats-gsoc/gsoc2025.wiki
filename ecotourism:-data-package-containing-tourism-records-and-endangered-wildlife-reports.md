@@ -26,10 +26,8 @@ Contributors, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Di Cook <dicook@monash.edu> is the
-  author of numerous R packages including tourr, nullabor, GGally.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+  author of numerous R packages including tourr, nullabor, GGally, and has had extensive GSOC experience since 2012.
+- Co-mentor: Lyn Cook <l.cook@uq.edu.au> is an expert in Australian wildlife.
 
 
 ## Tests
