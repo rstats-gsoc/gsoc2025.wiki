@@ -22,6 +22,8 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[spinebil: Package to provide diagnostics for projection pursuit]] | 350 | Need contributor | D Cook, J Leung, U Laa | |
 | [[ecotourism: data package containing tourism records and endangered wildlife reports]] | 350 | Need contributor | D Cook, L Cook | |
 | [[improvements to the R mixed model ecosystem]] | 175 or 350 | Writeup in progress | B Bolker, ? |  possibly some C++ |
+| [[pandemonium: GUI for cluster analysis with interactive visualization]] | 350 | Need contributor | U Laa, G Valencia | |
+
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
 has yet contacted mentors should be listed as 'need contributor'.
