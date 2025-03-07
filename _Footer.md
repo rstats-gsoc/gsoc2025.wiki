@@ -2,4 +2,4 @@
 
 ## Suraj Sharma https://github.com/Suraj079
 
-## Akanksha Koshti https://github.com/koshtiakanksha https://github.com/koshtiakanksha/GSOC/tree/main/torchvision_in_R
+## Akanksha Koshti, <ins>[**GitHub**](https://github.com/koshtiakanksha)</ins>, <ins>[**Test Results**](https://github.com/koshtiakanksha/GSOC/tree/main/torchvision_in_R)</ins>
