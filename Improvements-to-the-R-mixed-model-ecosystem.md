@@ -1,8 +1,7 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it solve?
+Mixed-model, also known as mixed-effects model or hierarchical model, is a class of statistical model that incorporates fixed and random effects with flexible covariance structures. These models are widely used where data are correlated or structured, e.g. repeated measures, longitudinal, clustered or hierarchical data, which are common across numerous disciplines. 
 
-(in progress)
 
 ## Related work
 
