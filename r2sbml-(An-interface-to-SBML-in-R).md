@@ -29,3 +29,6 @@ I am an experienced drug development researcher with more than a decade of exper
 
 ## Tests
 Please provide examples of R package development skills and C/C++ development skills.
+
+## Solutions of tests
+1. Suhaani Agarwal : [solution link](https://github.com/suhaani-agarwal/r_cpp) , [github profile](https://github.com/suhaani-agarwal)
