@@ -21,7 +21,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[grepreaper R Package Development]]          | 175           | Need contributor                  | D Shilane, TD Hocking                          |  grep                |
 | [[spinebil: Package to provide diagnostics for projection pursuit]] | 350 | Need contributor | D Cook, J Leung, U Laa | |
 | [[ecotourism: data package containing tourism records and endangered wildlife reports]] | 350 | Need contributor | D Cook, L Cook | |
-| [[Improvements to the R mixed model ecosystem]] | 175 or 350 | Writeup in progress | B Bolker, ? |  possibly some C++ |
+| [[Structured covariance matrices for lme4]] | 175 or 350 | Writeup in progress | B Bolker, E Tanaka, M Jagan |  possibly some C++ |
 | [[pandemonium: GUI for cluster analysis with interactive visualization]] | 350 | Need contributor | U Laa, G Valencia | |
 
 Project ideas have a 'Status' column which describes the current
