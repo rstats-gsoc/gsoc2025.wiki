@@ -23,6 +23,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ecotourism: data package containing tourism records and endangered wildlife reports]] | 350 | Need contributor | D Cook, L Cook | |
 | [[Structured covariance matrices for lme4]] | 175 or 350 | Writeup in progress | B Bolker, E Tanaka, M Jagan |  possibly some C++ |
 | [[pandemonium: GUI for cluster analysis with interactive visualization]] | 350 | Need contributor | U Laa, G Valencia | |
+| [[Enhancing the Jaya R Package for Efficient Optimization]]          | 350           | Need contributor                  | V Tiwari, ND Bokde                          |                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
