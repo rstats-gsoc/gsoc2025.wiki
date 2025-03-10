@@ -56,9 +56,9 @@ make them specific for your project.
     sources (containing file `DESCRIPTION`).  The script should ensure that all
     dependencies of **lme4** are installed in the user library, then build a
     source tarball, then perform a check on the source tarball.  Run the script 
-    and save the installation and check output from the check directory.  If the
-    output suggests problems with your set-up, then fix the problems and try
-    again.
+    and include in your submission the installation and check output from the
+    check directory.  If the output suggests problems with your set-up, then fix
+    the problems and try again.
 
 - Medium: something a bit more complicated. You can encourage contributors to
   write a script or some functions that show their R coding abilities.
@@ -77,9 +77,15 @@ make them specific for your project.
 
   * Submit a pull request fixing one of the issues in the GitHub repository.
     An ideal patch will make minimal necessary changes to the R sources, improve
-    the documentation, and add suitable regression tests.
+    the documentation (where appropriate), and add suitable regression tests.
+    Some suggested issues: 
+    [#705](https://github.com/lme4/lme4/issues/705),
+    [#555](https://github.com/lme4/lme4/issues/555),
+    [#464](https://github.com/lme4/lme4/issues/464),
+    [#396](https://github.com/lme4/lme4/issues/396),
+    [#211](https://github.com/lme4/lme4/issues/211), ...
 
-    **MJ: We should provide a list of suitable issues.**
+    **MJ: I've "suggested" these but feel free to amend.**
 
 ## Solutions of tests
 
