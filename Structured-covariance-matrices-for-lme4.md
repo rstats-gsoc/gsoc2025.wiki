@@ -13,19 +13,19 @@ This project aims to add these capabilities to `lme4`.
 * The `glmmTMB` package supports a variety of structured covariance matrices (although not in a modular way). We will be able to re-use some of the formula-processing machinery (implemented in the `reformulas` package).
 * The Bayesian/sampling-based `MCMCglmm` and (to some extent) `brms` also provide covariance structures. These will be useful mostly for inspiration, since the internal architectures are very different.
 * The INLA package provides tools for constructing efficient, spatially structured precision matrices (the inverse of the covariance matrix); it would be nice to be able to take advantage of it, but may not be feasible because the architecture of `lme4` is heavily based on *Cholesky factors* (a matrix square root of the covariance matrix) rather than precision matrices (or Cholesky factors of precision matrices).
+* the [pedigreemm package](https://cran.r-project.org/package=pedigreemm) implements kinship/pedigree structures in mixed models on top of `lme4` machinery. We might be able to incorporate some of this machinery (although more of the code is written in C++, and the methods might be too specialized for easy re-use).
 
 ## Details of your coding project
 
-We will start by reviewing the `flexLambda` design ...
-
-* minimal goal: back-compatible modular structure, documentation and tests, implementation of compound symmetric and diagonal structures
-* document and test (test-driven??)
-* maintain strict back-compatibility/test passage
-* compare against `nlme`, `glmmTMB` results
+* We will start by reviewing the `flexLambda` branch to see what aspects of the design, and what parts of the original code, can be re-used vs. needing to be rethought/rewritten.
+* This is a good case for *test-driven development*; we will start by building tests based on fitting with covariance structures available in `nlme` and `glmmTMB`
+* Our minimal goal is a completely backward-compatible modular structure that implements classes for (at least) diagonal and AR1 covariance structures, including documentation and tests
+* Classes will need to include their own `print()` methods
+* An additional feature will be an `up2date()` function similar to [glmmTMB::up2date()](https://glmmtmb.github.io/glmmTMB/reference/gt_load.html) which allows re-use of saved models from previous versions of `lme4`
 
 ## Expected impact
 
-* 
+As discussed above, `lme4` is one of the most widely used mixed model packages, with strong support from downstream methods. Covariance structures are one of its most important missing features. While other packages (`glmmTMB`/`MCMCglmm`/`brms`) also provide these structures, `lme4` is the best scaling method in some cases; its different internal architecture provides diversity in the mixed model ecosystem.
 
 ## Mentors
 
