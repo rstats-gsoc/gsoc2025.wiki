@@ -71,4 +71,5 @@ Write out the necessary equations underlying the mixture distribution to be incl
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-- Vaibhav M, [Github](https://github.com/vai-man), [Easy-Test](https://github.com/Vai-Man/test-solutions-for-dirichletprocess/tree/main/easy-test)
+- Vaibhav M, [GitHub](https://github.com/vai-man), [Test Results](https://github.com/Vai-Man/test-solutions-for-dirichletprocess/tree/main/easy-test)
+- Priyanshu Tiwari, [GitHub](https://github.com/plato-12), [Test Results](https://github.com/plato-12/gsoc-25-tasks)
