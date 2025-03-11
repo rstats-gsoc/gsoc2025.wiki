@@ -57,6 +57,8 @@ contacting the mentors above.
     **MJ: Is the task to implement two covariance matrix structures or to write
           two functions implementing one covariance matrix structure ... ?**
 
+    **ET: Perhaps switch this one to Hard and below to Medium? This test is close to the objective of the project.**
+
 - Hard: Submit a pull request fixing one of the issues in the GitHub repository.
     An ideal patch will make minimal necessary changes to the R sources, improve
     the documentation (where appropriate), and add suitable regression tests.
@@ -71,6 +73,8 @@ contacting the mentors above.
 
 ## Solutions of tests
 
-Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+Contributors, please post a link to your test results below.
+
+| Contributor Name | GitHub Profile | Test Results |
+|------------------|----------------|--------------|
+|                  |                |              |
