@@ -33,7 +33,7 @@ The R Dev Container has proved a useful tool for novice contributors, especially
 
 When people are working in remote or low resource environments, running the container on GitHub Codespaces or as a GitLab Workspace may not be practical. Improving the local setup for macOS and Windows users will mean that local use can be recommended as a viable option in general and may even be attractive for experienced contributors that would prefer to use an isolated dev environment.
 
-While RStudio is still perhaps the most widely used IDE for R, we are prioritising Positron as a familiar IDE that supports debugging. This may lay the foundation for using the container with other IDEs that support R and C such as CLion and Emacs.
+While RStudio is still perhaps the most widely used IDE for R, we are prioritising Positron as a familiar IDE that supports C debugging. This may lay the foundation for using the container with other IDEs that support R and C such as CLion and Emacs.
 
 ## Mentors
 
