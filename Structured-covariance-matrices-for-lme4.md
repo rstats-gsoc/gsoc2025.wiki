@@ -30,10 +30,10 @@ As discussed above, `lme4` is one of the most widely used mixed model packages, 
 ## Mentors
 
 - EVALUATING MENTOR: Ben Bolker <bolker@mcmaster.ca> is the maintainer of `lme4` and an active contributor to `glmmTMB`. He has previous experience with GSOC (`phylobase` (as mentor, 2008), `directlabels` (as co-/secondary mentor, 2021))
-- Emi Tanaka <dr.emi.tanaka@gmail.com> is the author of the `edibble` and `nestr` CRAN packages and co-maintainer of the [Mixed Models task view](https://cran.r-project.org/web/views/MixedModels.html)
+- Emi Tanaka <emi.tanaka@anu.edu.au> is the author of the `edibble` and `nestr` CRAN packages and co-maintainer of the [Mixed Models task view](https://cran.r-project.org/web/views/MixedModels.html)
 - Mikael Jagan <jaganmn@mcmaster.ca> is an author of the recommended `Matrix` package and maintainer of several other CRAN packages, and is an active contributor of detailed bug reports and patches for base R.
 
-Contributors, please contact mentors below after completing at least one
+Contributors, please contact mentors above after completing at least one
 of the tests below.
 
 ## Tests
@@ -41,18 +41,7 @@ of the tests below.
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
-MENTORS: write several tests that potential contributors can do to
-demonstrate their capabilities for this particular project.  Ask some
-hard questions that will give you insight about how the contributors write
-code to solve problems. You'll see that the harder the questions that
-you ask, the easier it will be for you to choose between the contributors
-that apply for your project!  Please modify the suggestions below to
-make them specific for your project.
-
-- Easy: something that any useR should be able to do, e.g. download some existing
-  package listed in the Related Work, and run it on some example data.
-
-  * Write a shell script to be run in the top level directory of the **lme4**
+- Easy: Write a shell script to be run in the top level directory of the **lme4**
     sources (containing file `DESCRIPTION`).  The script should ensure that all
     dependencies of **lme4** are installed in the user library, then build a
     source tarball, then perform a check on the source tarball.  Run the script 
@@ -60,10 +49,7 @@ make them specific for your project.
     check directory.  If the output suggests problems with your set-up, then fix
     the problems and try again.
 
-- Medium: something a bit more complicated. You can encourage contributors to
-  write a script or some functions that show their R coding abilities.
-   
-  * Use the modular framework described in `?lme4::modular` to write two R
+- Medium: Use the modular framework described in `?lme4::modular` to write two R
     functions implementing (some kind of) structured covariance matrices, first
     by writing a wrapper for the objective function and then by hacking the
     `reTrms` list object.
@@ -71,11 +57,7 @@ make them specific for your project.
     **MJ: Is the task to implement two covariance matrix structures or to write
           two functions implementing one covariance matrix structure ... ?**
 
-- Hard: Can the contributor write a package with Rd files, tests, and vignettes?
-  If your package interfaces with non-R code, can the contributor write in that
-  other language?
-
-  * Submit a pull request fixing one of the issues in the GitHub repository.
+- Hard: Submit a pull request fixing one of the issues in the GitHub repository.
     An ideal patch will make minimal necessary changes to the R sources, improve
     the documentation (where appropriate), and add suitable regression tests.
     Some suggested issues: 
