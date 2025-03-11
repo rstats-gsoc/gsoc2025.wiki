@@ -49,4 +49,5 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
-- Prateek Kumar, [Prateek0xeo](https://github.com/Prateek0xeo), [TEST RESULTS](https://github.com/Prateek0xeo/gsoc25/tree/master)
+- Prateek Kumar, [GitHub Profile](https://github.com/Prateek0xeo), [Test Results](https://github.com/Prateek0xeo/gsoc25/tree/master)
+- Akanksha Koshti, [GitHub Profile](https://github.com/koshtiakanksha), [Test Results](https://github.com/koshtiakanksha/GSOC/tree/main/torchvision_in_R)
