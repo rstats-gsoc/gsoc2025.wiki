@@ -38,4 +38,4 @@ of the tests below.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-1. Divendra Yadav, [GitHub Profile](https://github.com/Divendra2006),[Easy Solution](https://github.com/Divendra2006/pandemonium1),[Medium Solution](https://github.com/Divendra2006/pandemonium1)
+1. Divendra Yadav, [GitHub Profile](https://github.com/Divendra2006),[Easy Solution](https://github.com/Divendra2006/pandemonium),[Medium Solution](https://github.com/Divendra2006/pandemonium1)
