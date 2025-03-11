@@ -59,7 +59,7 @@ contacting the mentors above.
 
     **ET: Perhaps switch this one to Hard and below to Medium? This test is close to the objective of the project.**
 
-- Hard: Submit a pull request fixing one of the issues in the GitHub repository.
+- Hard: Submit a pull request fixing one of the [issues in the `lme4` GitHub repository](https://github.com/lme4/lme4/issues).
     An ideal patch will make minimal necessary changes to the R sources, improve
     the documentation (where appropriate), and add suitable regression tests.
     Some suggested issues: 
@@ -67,7 +67,7 @@ contacting the mentors above.
     [#555](https://github.com/lme4/lme4/issues/555),
     [#464](https://github.com/lme4/lme4/issues/464),
     [#396](https://github.com/lme4/lme4/issues/396),
-    [#211](https://github.com/lme4/lme4/issues/211), ...
+    [#211](https://github.com/lme4/lme4/issues/211).
 
     **MJ: I've "suggested" these but feel free to amend.**
 
