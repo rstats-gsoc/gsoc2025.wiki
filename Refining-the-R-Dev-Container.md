@@ -19,7 +19,7 @@ See the project reports from [2023](https://startrooper08.github.io/GSoC_Learnin
 
 There are three improvements we would like to prioritise for this GSoC project:
 
-1. Modifying the container configuration to enable debugging with LLDB ([issue #96](https://github.com/r-devel/r-dev-env/issues/196).
+1. Modifying the container configuration to enable debugging with LLDB ([issue #96](https://github.com/r-devel/r-dev-env/issues/196)).
 2. Modify the build process and the container configuration so that local use is practical at least on macOS and preferably also on Windows. (For macOS will require fixing issues [#112](https://github.com/r-devel/r-dev-env/issues/112) and [#176](https://github.com/r-devel/r-dev-env/issues/176))
 3. Adjust the container to work in the Positron IDE. This may be used locally or via SSH with [DevPod](https://devpod.sh).
 
