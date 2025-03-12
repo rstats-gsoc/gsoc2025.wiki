@@ -66,8 +66,7 @@ contacting the mentors above.
     [#705](https://github.com/lme4/lme4/issues/705),
     [#555](https://github.com/lme4/lme4/issues/555),
     [#464](https://github.com/lme4/lme4/issues/464),
-    [#396](https://github.com/lme4/lme4/issues/396),
-    [#211](https://github.com/lme4/lme4/issues/211).
+    [#396](https://github.com/lme4/lme4/issues/396).
 
     **MJ: I've "suggested" these but feel free to amend.**
 
