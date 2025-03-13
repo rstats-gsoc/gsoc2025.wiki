@@ -63,4 +63,4 @@ Students should submit their test results below:
 
 | Contributor Name | GitHub Profile | Test Results |
 |------------------|----------------|--------------|
-|                  |                |              |
+|Vaibhav Manihar|[Github](https://github.com/vai-man)|[Test Results](https://github.com/Vai-Man/Jaya-Optimization)|
