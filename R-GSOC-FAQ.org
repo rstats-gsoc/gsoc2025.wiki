@@ -1,3 +1,17 @@
+** How to sign up as a mentor on google's web app
+
+Google web app is https://summerofcode.withgoogle.com
+
+If you have never mentored in GSOC before, you need to ask for the
+admins to add you, by writing a message on the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r google group]].
+
+If you have already been a GSOC mentor in a previous year, you need to
+login and accept the new terms of service, after which an admin can
+add you as a mentor. Here are some detailed instructions about how to
+accept the new terms of service: the interface shows "Status:
+Accepted", expand the section, click on each form
+and scroll to click Accept on each one.
+
 ** What is new since 2022?
 
 - Students are now called contributors.
@@ -11,23 +25,49 @@
 Mentors should ideally provide an email and github ID so contributors can easily get in touch. Mentors may be provide other contact info (linkedin etc) but that is not a substitute for email/github which are the most important.
 
 ** I am a university professor, can I mentor one of my students?
+In general, the answer is no.
+First of all, it is not OK to favor contributors from the same
+institution (all contributor applications for a project must be
+considered). The official GSOC rules state: "UNIVERSITIES: If you are
+a university, we expect you to select contributors outside of your
+program. Selecting contributors from your university is okay (1
+contributor tops) but if you accept more than 1 contributor from your
+university you likely won't be accepted into GSoC again. You should be
+bringing new contributors into your project." Therefore, for R project
+to be accepted as an organization in future editions of GSOC,
+accepting contributors from the same institution as their mentor needs
+to be an exception (not the rule).
 
-First of all, it is not OK to favor contributors from the same institution (all contributor applications for a project must be considered). The official GSOC rules state: "UNIVERSITIES: If you are a university, we expect you to select contributors outside of your program. Selecting contributors from your university is okay (1 contributor tops) but if you accept more than 1 contributor from your university you likely won't be accepted into GSoC again. You should be bringing new contributors into your project." Therefore, for R project to be accepted as an organization in future editions of GSOC, accepting contributors from the same institution as their mentor needs to be an exception (not the rule).
-
-However in the past we have accepted contributors from the same institution as their mentor, as long as there is another co-mentor from another institution --- the idea is to encourage contributors to join the wider R package development community, and to make sure the project is beneficial to the wider useR community. Please keep in mind that the point of GSOC is to bring new contributors into the free/open-source software development, and not to finance the summer research projects of university students.
+However in the past we have accepted contributors from the same
+institution as their mentor, as long as there is another co-mentor
+from another institution --- the idea is to encourage contributors to
+join the wider R package development community, and to make sure the
+project is beneficial to the wider useR community. Please keep in mind
+that the point of GSOC is to bring new contributors into the
+free/open-source software development, and not to finance the summer
+research projects of university students.
 
 ** Who can be a mentor?
 
-Each GSOC mentor should be ready to spend some time advising their contributor on their R coding project. For a particular project, we normally require two mentors from different physical institutions (this helps to make sure that contributors still get mentorship, even if one of the two mentors drops out of GSOC). For each project there should be at least one mentor with: 
+Each GSOC mentor should be ready to spend some time advising their
+contributor on their R coding project. For a particular project, we
+normally require two mentors from different physical institutions
+(this helps to make sure that contributors still get mentorship, even
+if one of the two mentors drops out of GSOC). For each project there
+should be at least one mentor with:
 
 - previous GSOC experience
 - R package development experience 
 - domain expertise 
-(please list qualifications in the Mentors section of the project idea wiki page)
+(please list qualifications in the Mentors section of the project idea
+wiki page)
 
 ** When will projects be evaluated/accepted/dropped?
 
-After the hard deadline for contributor applications to Google, mentors and org admins will rate all contributor applications. Google will assign us funding for a certain number of contributors, and only the top projects will be funded.
+After the hard deadline for contributor applications to Google,
+mentors and org admins will rate all contributor applications. Google
+will assign us funding for a certain number of contributors, and only
+the top projects will be funded.
 
 ** After a mentor has written a project idea, how much time should he/she expect to spend reviewing potential contributors? 
 
@@ -52,8 +92,17 @@ accept a less autonomous contributor.
 
 ** Is there a max number of projects per mentor?
 
-There is no hard max, but mentoring is a serious time committment, so it is suggested that each mentor commit to a small number of projects (preferably 1 or 2, max 3). Because mentor time committment is correlated with project success, we would rather rank/fund a smaller number of projects all of which succeed, than a larger number of projects, some of which fail. (Failures are viewed unfavorably by google)
-Google's guideline has always been that one mentor should only have one primary project, given the time required to produce good output. R project has typically restricted newer mentors and mentor teams to one or two projects until we have an understanding of the quality of projects and mentorship that they create.
+There is no hard max, but mentoring is a serious time committment, so
+it is suggested that each mentor commit to a small number of projects
+(preferably 1 or 2, max 3). Because mentor time committment is
+correlated with project success, we would rather rank/fund a smaller
+number of projects all of which succeed, than a larger number of
+projects, some of which fail. (Failures are viewed unfavorably by
+google) Google's guideline has always been that one mentor should only
+have one primary project, given the time required to produce good
+output. R project has typically restricted newer mentors and mentor
+teams to one or two projects until we have an understanding of the
+quality of projects and mentorship that they create.
 
 ** How many contributors should a mentor expect to apply to each project idea? 
 
@@ -97,4 +146,10 @@ mentors (as well as contributors) via the [[https://groups.google.com/forum/#!fo
 
 ** Can there be more than one contributor per R package?
 
-There can certainly be more than one contributor per R package, as long as the contributors are working on different aspects of the package, and that this is clearly reflected in their project proposals. However, if there is a lack of slots available from Google, we will prefer to allocate them 1 for each R package. In that case, mentors may have to make a choice between two (or more) good contributors.
+There can certainly be more than one contributor per R package, as
+long as the contributors are working on different aspects of the
+package, and that this is clearly reflected in their project
+proposals. However, if there is a lack of slots available from Google,
+we will prefer to allocate them 1 for each R package. In that case,
+mentors may have to make a choice between two (or more) good
+contributors.
