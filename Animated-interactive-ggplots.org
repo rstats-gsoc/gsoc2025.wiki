@@ -177,4 +177,4 @@ Contributors, please post a link to your test results here.
 - Your name, your solution here
 - Tarun Choudhary, [[https://github.com/busttech/test-solutions-of-animint][Easy]]           ,  [[https://github.com/busttech/test-solutions-of-animint][Medium-test-Solution]]       , [[https://github.com/busttech/test-solutions-of-animint][Medium-Hard-test-Solution]]       , [[https://github.com/animint/animint2/pull/176][Hard-test-Solution]]
 - Biplab Sutradhar, [[https://github.com/biplab-sutradhar/gallery/blob/main/README.md][Solution]]
-- Suhaani Agarwal , [[https://github.com/suhaani-agarwal/r/blob/main/README.md][Solution]] , [[https://github.com/suhaani-agarwal][Github]]
+- Suhaani Agarwal , [[https://github.com/suhaani-agarwal/r/blob/main/README.md][Solutions]] , [[https://github.com/suhaani-agarwal][Github]]
