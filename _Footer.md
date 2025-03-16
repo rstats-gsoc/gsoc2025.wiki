@@ -1,1 +1,0 @@
-- Wenjie Lan, [GitHub](https://github.com/YancyLan), [Test Results](https://github.com/YancyLan/Test_Result_Dirichletprocess)
