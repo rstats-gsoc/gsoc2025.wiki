@@ -45,3 +45,4 @@ Contributors, please post a link to your test results here.
 - Dev Goel, [Test Solutions](https://github.com/corsairier/ecotourism-GSoC_Test)
 - **Harshitha**, [Test Results](https://github.com/harshitha1201/test_results)
 - Andrew Harper [Test Solutions](https://github.com/amitchharper/ecotourism-tests)
+- Farhan Reynaldo Hutabarat [Test Solutions](https://github.com/farhanreynaldo/gsoc-ecotourism)
