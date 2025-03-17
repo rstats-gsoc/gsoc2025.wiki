@@ -34,7 +34,7 @@ As discussed above, `lme4` is one of the most widely used mixed model packages, 
 - Mikael Jagan <jaganmn@mcmaster.ca> is an author of the recommended `Matrix` package and maintainer of several other CRAN packages, and is an active contributor of detailed bug reports and patches for base R.
 
 Contributors, please contact mentors above after completing at least one
-of the tests below.
+of the tests below. Feel free to submit partial solutions of the "medium" or "hard" tests if necessary.
 
 ## Tests
 
