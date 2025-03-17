@@ -65,10 +65,11 @@ contacting the mentors above.
     Some suggested issues: 
     [#705](https://github.com/lme4/lme4/issues/705),
     [#555](https://github.com/lme4/lme4/issues/555),
-    [#464](https://github.com/lme4/lme4/issues/464),
-    [#396](https://github.com/lme4/lme4/issues/396).
+    [#227](https://github.com/lme4/lme4/issues/227) [implement an `autoscale` option in `lmerControl`, which would apply to all numeric columns of the model matrix, but don't worry about back-transforming],
+    [#770](https://github.com/lme4/lme4/issues/770),
+    [#724](https://github.com/lme4/lme4/issues/724)
 
-    **MJ: I've "suggested" these but feel free to amend.**
+Also feel free to choose your own issue and request permission to use that issue as your test.
 
 ## Solutions of tests
 
