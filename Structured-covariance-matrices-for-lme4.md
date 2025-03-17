@@ -49,17 +49,18 @@ contacting the mentors above.
     check directory.  If the output suggests problems with your set-up, then fix
     the problems and try again.
 
-- Medium: Use the modular framework described in `?lme4::modular` to write two R
-    functions implementing (some kind of) structured covariance matrices, first
-    by writing a wrapper for the objective function and then by hacking the
-    `reTrms` list object.
+- Medium: Use the modular framework described in `?lme4::modular` to write an R
+    functions implementing a diagonal covariance matrices by writing a wrapper 
+    for the objective function; the wrapper function should take as its argument a vector of
+    the standard deviations of the covariance matrix, construct a new vector of zeros containing
+    the elements of the scaled Cholesky factor of the blocks of the random effects covariance matrix  
+    (hint: to determine the indices of diagonal elements of the Cholesky factor in the vector, see the
+    `$reTrms$lower` element of the results of `lFormula()`).  Then call `nloptwrap` or `bobyqa` with this
+    wrapper function to fit the model.
+    
+    As a test, set up an example with a random term `(f|g)` where `f` is a factor (so that the `||` syntax doesn't work).
 
-    **MJ: Is the task to implement two covariance matrix structures or to write
-          two functions implementing one covariance matrix structure ... ?**
-
-    **ET: Perhaps switch this one to Hard and below to Medium? This test is close to the objective of the project.**
-
-- Hard: Submit a pull request fixing one of the [issues in the `lme4` GitHub repository](https://github.com/lme4/lme4/issues).
+- Hard: Submit a pull request fixing one of the following issues from the [`lme4` GitHub issues list](https://github.com/lme4/lme4/issues).
     An ideal patch will make minimal necessary changes to the R sources, improve
     the documentation (where appropriate), and add suitable regression tests.
     Some suggested issues: 
@@ -69,7 +70,7 @@ contacting the mentors above.
     [#770](https://github.com/lme4/lme4/issues/770),
     [#724](https://github.com/lme4/lme4/issues/724)
 
-Also feel free to choose your own issue and request permission to use that issue as your test.
+    You may also contact the mentors to request permission to solve a different issue for your test.
 
 ## Solutions of tests
 
