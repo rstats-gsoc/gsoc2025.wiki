@@ -162,5 +162,4 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 1. AFRAAZ ALI https://github.com/AFRAAZALI001 EASY TEST
-[plotModel_submission_2.pdf](https://github.com/user-attachments/files/19307349/plotModel_submission_2.pdf)
 
