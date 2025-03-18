@@ -45,3 +45,7 @@ Potential contributor test results (to edit)
 1) venom1204    [[https://github.com/Rdatatable/data.table/issues/6665][issue1]]  [[https://github.com/Rdatatable/data.table/pull/6678][pr for issue1]],[[https://github.com/Rdatatable/data.table/issues/6556][issue2]] 
   [[https://github.com/Rdatatable/data.table/pull/6713][pr for issue2]]
 
+2) Mukulyadav2004    [[https://github.com/Rdatatable/data.table/issues/6806][issue1]]   [[https://github.com/Rdatatable/data.table/pull/6816][pr for issue1]]
+[[https://github.com/Rdatatable/data.table/issues/6859][issue2]]
+[[https://github.com/Rdatatable/data.table/pull/6865][pr for issue2]]
+[[https://github.com/Rdatatable/data.table/issues/6855][issue3]][[https://github.com/Rdatatable/data.table/pull/6870][pr for issue3]]
