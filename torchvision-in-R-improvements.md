@@ -51,3 +51,4 @@ Contributors, please post a link to your test results here.
 
 - Prateek Kumar, [GitHub Profile](https://github.com/Prateek0xeo), [Test Results](https://github.com/Prateek0xeo/gsoc25/tree/master)
 - Akanksha Koshti, [GitHub Profile](https://github.com/koshtiakanksha), [Test Results](https://github.com/koshtiakanksha/GSOC/tree/main/torchvision_in_R)
+- Priyanshu Tiwari, [GitHub Profile](https://github.com/plato-12), [Test Results](https://github.com/plato-12/gsoc-25-torchvision)
