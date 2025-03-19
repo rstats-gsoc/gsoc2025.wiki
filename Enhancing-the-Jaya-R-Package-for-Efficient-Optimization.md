@@ -65,3 +65,4 @@ Students should submit their test results below:
 |------------------|----------------|--------------|
 |Vaibhav Manihar|[Github](https://github.com/vai-man)|[Test Results](https://github.com/Vai-Man/Jaya-Optimization)|
 |Priyanshu Tiwari|[Github](https://github.com/plato-12)|[Easy & Medium Tasks](https://github.com/plato-12/gsoc-25-jaya), [Hard Task (Package Implementation)](https://github.com/plato-12/jaya-enhancement)|
+|Afraaz Ali| [GITHUB](https://github.com/afraazali001)|[EASY TEST ](https://github.com/afraazali001/EASY-TEST-JAYA-PACKAGE-)
