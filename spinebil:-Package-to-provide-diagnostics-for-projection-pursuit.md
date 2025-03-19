@@ -49,3 +49,5 @@ contacting the mentors above.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+
+1. Chengming Ma, [GitHub Profile](https://github.com/circle2red), [Test Results](https://github.com/circle2red/GSOC-2025-spinebil-Tests) and [Patches](https://github.com/uschiLaa/spinebil/pull/4)
