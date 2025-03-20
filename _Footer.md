@@ -1,1 +1,1 @@
-* Nanthitha Balamurugan - [Test Solution](https://github.com/nanthithab27/ecotourism-GSOC-Test/tree/main)
+Nanthitha Balamurugan - [Test Solution](https://github.com/nanthithab27/ecotourism-GSOC-Test/tree/main)
