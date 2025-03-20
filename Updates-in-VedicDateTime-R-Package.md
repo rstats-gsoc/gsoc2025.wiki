@@ -60,4 +60,5 @@ Students should post a link to their test results below:
 | Contributor Name | GitHub Profile | Test Results |
 |------------------|----------------|--------------|
 |   Niall Unani    |[GitHub](https://github.com/niallBytes)|[Medium](https://github.com/niallBytes/VedicMuhurta) [Hard](https://github.com/niallBytes/VedicDummyPackage.git)|
+| Sanat Kumar Gupta| [GitHub](https://github.com/SKG24) | [Test Results](https://github.com/SKG24/VedicDateTime/tree/main) |
 
