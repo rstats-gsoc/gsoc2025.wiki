@@ -41,8 +41,12 @@ Better performance also helps the environment, reducing the amount of CPU cycles
 
 - EVALUATING MENTOR: ???
 - Other Dev: Toby Hocking <toby.hocking@r-project.org> 
+- maybe mentor: Dr. Gordon Ross (co-author of the package along with Dean Markwick) who proposed a different direction for the project. Rather than focusing on the multivariate normal models, he's interested in reimplementing the core MCMC routines in C/C++/Fortran to address
+performance issues.
 - Maybe Mentor: Dean Markwick <dean.markwick@talk21.com>. Finance quant, experienced in Bayesian statistics. 
 - IMPORTANT: Potential students would need to email Dean or one of the other authors (Gordon J. Ross [aut], Dean Markwick [aut, cre], Kees Mulder ORCID iD [ctb], Giovanni Sighinolfi [ctb], Filippo Fiocchi [ctb]) to see if one of them could be the main/evaluating mentor.
+
+you might try asking one of the authors from the Bayesian task view, https://cran.r-project.org/web/views/Bayesian.html check their GitHub and see if there are active before emailing them or instead of email, you may just try to tag them in that issue that you created. for open-source, we prefer public communications on GitHub instead of private communications on email.
 
 ## Tests
 
