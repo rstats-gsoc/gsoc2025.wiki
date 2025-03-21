@@ -12,7 +12,7 @@ There are also many R/LLM interfaces, which will likely be useful for implementi
 
 ## Details of your coding project
 
-The contributor will experiment with prompt engineering and RAG-based approaches to customizing a chatbot to R programming and contribution tasks. The output will be an R package that encapsulates the customizations and provides an interface to the bot. The package will rely on existing packages for capabilities like communicating with the model, embedding a chat widget in a simple Shiny app and indexing R-related documentation.
+The contributor will experiment with prompt engineering, tool calling and RAG-based approaches to customizing a chatbot to R programming and contribution tasks. The output will be an R package that encapsulates the customizations and provides an interface to the bot. The package will rely on existing packages for capabilities like communicating with the model, embedding a chat widget in a simple Shiny app and indexing R-related documentation.
 
 ## Expected impact
 
