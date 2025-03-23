@@ -53,3 +53,5 @@ Contributors, please post a link to your test results here.
 1. Chengming Ma, [GitHub Profile](https://github.com/circle2red), [Test Results](https://github.com/circle2red/GSOC-2025-spinebil-Tests) and [Patches](https://github.com/uschiLaa/spinebil/pull/4)
 
 2. Mukul kumar, [Github profile](https://github.com/Mukulyadav2004), [Test result](https://github.com/Mukulyadav2004/Spinebil-tests)
+
+3. Vidhaan Khare, [Github profile](https://github.com/Vidhaankhare16), [Test results](https://github.com/Vidhaankhare16/GSOC-2025-Spinebil-Test-results)
