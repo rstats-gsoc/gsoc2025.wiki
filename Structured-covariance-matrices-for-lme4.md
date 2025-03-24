@@ -80,3 +80,4 @@ Contributors, please post a link to your test results below.
 | Contributor Name | GitHub Profile | Test Results |
 |------------------|----------------|--------------|
 | Divendra Yadav   |[GitHub Profile](https://github.com/Divendra2006)|[Easy](https://github.com/Divendra2006/lme4Test), [Medium](https://github.com/Divendra2006/lme4Test)              |
+| Wenjie Lan   |[GitHub Profile](https://github.com/YancyLan)|[Easy & Medium](https://github.com/YancyLan/lme4_test_solution) |
