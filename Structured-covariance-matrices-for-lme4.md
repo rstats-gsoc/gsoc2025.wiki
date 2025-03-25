@@ -82,4 +82,4 @@ Contributors, please post a link to your test results below.
 | Divendra Yadav   |[GitHub Profile](https://github.com/Divendra2006)|[Easy](https://github.com/Divendra2006/lme4Test), [Medium](https://github.com/Divendra2006/lme4Test)              |
 | Wenjie Lan   |[GitHub Profile](https://github.com/YancyLan)|[Easy & Medium](https://github.com/YancyLan/lme4_test_solution) |
 | Nicolò Raganato|[GitHub Profile](https://github.com/r499y)|[Easy](https://github.com/r499y/lme4-test/tree/main), [Medium](https://github.com/r499y/lme4-test/tree/main/medium-task), [Hard](https://github.com/lme4/lme4/pull/823) |
-| Greg Forkutza | [GitHub Profile](https://github.com/GregForkutza)| [Easy](https://github.com/GregForkutza/lme4) |
+| Greg Forkutza | [GitHub Profile](https://github.com/GregForkutza)| [Easy](https://github.com/GregForkutza/lme4) | [Hard](https://github.com/lme4/lme4/pull/826) |
