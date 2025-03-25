@@ -39,5 +39,5 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 1. Divendra Yadav, [GitHub Profile](https://github.com/Divendra2006),[Easy Solution](https://github.com/Divendra2006/Gsoc2025),[Medium Solution](https://github.com/Divendra2006/Gsoc2025) ,[Hard Solution](https://github.com/Divendra2006/Gsoc2025)
-2. Afraaz Ali [GITHUB](https://github.com/afraazali001/), [EASY TEST ](https://github.com/afraazali001/NLDR-/tree/main/EASY-FILE),[MEDIUM TEST](https://github.com/afraazali001/NLDR-/tree/main/MEDIUM%20TEST), [HARD TEST][[(https://github.com/afraazali001/NLDR-VISUALIZER](https://github.com/afraazali001/NLDR-/tree/main/HARD-TEST)]
+2. Afraaz Ali [GITHUB](https://github.com/afraazali001/), [EASY TEST ](https://github.com/afraazali001/NLDR-/tree/main/EASY-FILE),[MEDIUM TEST](https://github.com/afraazali001/NLDR-/tree/main/MEDIUM%20TEST), [HARD TEST](https://github.com/afraazali001/NLDR-/tree/main/HARD-TEST)
 3. Vaibhav Manihar, [GitHub](https://github.com/vai-man), [Easy Test](https://github.com/Vai-Man/NLDR-Visualizer/tree/main/easy-test), [Medium Test](https://github.com/Vai-Man/NLDR-Visualizer/tree/main/medium-test), [Hard Test](https://github.com/Vai-Man/NLDR-Visualizer/tree/main/hard-test)
