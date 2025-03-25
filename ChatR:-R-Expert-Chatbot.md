@@ -36,4 +36,4 @@ contacting the mentors above.
 
 Contributors, please post a link to your test results here.
 - Dev Goel, [Test Solutions](https://github.com/corsairier/ChatR-Tests-GSoC)
-- Afraaz Ali [GITHUB PROFILE](https://github.com/afraazali001)[EASY TEST](https://github.com/afraazali001/CHATBOT/)
+- Afraaz Ali, [GITHUB PROFILE](https://github.com/afraazali001), [EASY TEST](https://github.com/afraazali001/CHATBOT/)
