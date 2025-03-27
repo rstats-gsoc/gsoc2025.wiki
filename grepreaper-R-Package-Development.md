@@ -54,6 +54,7 @@ Contributors, please post a link to your test results here.
     EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 
 1. Aarya Pandey, [GitHub Profile](https://github.com/geeky33), [Test Results](https://github.com/geeky33/grepreaper/blob/master/gsoc_tasks.md)
+2. Afraaz Ali, [GITHUB PROFILE](https://github.com/afraazali001/), [TEST SOLUTION](https://github.com/afraazali001/GREPREAPER)
 
 Please do not edit this footer! Instead click Edit button in upper right.
 
