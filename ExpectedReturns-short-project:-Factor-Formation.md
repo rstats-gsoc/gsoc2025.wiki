@@ -46,6 +46,7 @@ Students engaged in this project will obtain a deeper understanding of:
 
 [Replication Process in Finance](https://github.com/bkelly-lab/ReplicationCrisis/tree/master/Analysis)
 
+[FactorFactory](https://github.com/cdldl/FactorFactory)
 
 Details of Your Coding Project
 
@@ -58,18 +59,17 @@ Core Functions
 Documentation
 
     Documentation for Chen and Zimmermann's naming convention
-    Documentation for multiple data providers (i.e. eodhd.com, Bloomberg) field names to Bryan Kelly's naming convention
+    Documentation for multiple data providers, field names to Bryan Kelly's naming convention
     Vignettes with test cases with FactorAnalytics R library
     Vignettes with test cases with ExpectedReturns R library
 
 Testing
 
     Comprehensive unit testing for every major function and to test factors to ensure code quality and reliability.
-    Validate tests to create an R package on CRAN
 
 Expected Impact
 
-We aim to enhance the toolkit available for financial factor research. This project will democratize access to sophisticated factor replication methodologies, empowering a broader segment of the academic and professional finance community to conduct rigorous, reproducible research. FactorFactory is poised to set new standards for transparency and methodological rigor in financial research, fostering innovation and encouraging a deeper, more critical engagement with financial models and theories.
+We aim to enhance the toolkit available for financial factor research. This project will democratize access to sophisticated factor replication methodologies, empowering a broader segment of the academic and professional finance community to conduct rigorous, reproducible research. 
 
 
 ### Steps for this project:
