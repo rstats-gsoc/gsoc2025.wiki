@@ -82,12 +82,12 @@ _Commodities for the Long Run_
 
 # Mentors
 
-- EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
-author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
+- EVALUATING MENTOR [Justin M. Shea, Senior Lecturer & Prop trading member](https://www.linkedin.com/in/justinmshea/)
+author of `neverhpfilter`, and `wooldridge` R packages. Contributor
 to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
-developed some of the most popular R packages for quantitative finance, and has been a 
-GSOC administrator from 2008-2022.
+published many R packages, among the most downloaded for quantitative finance, and has been a 
+GSOC administrator from 2008-present.
 - [Harry He, Phd - Researcher](https://www.linkedin.com/in/harryziyuhe/) 
 - [Bryan Rodriguez, Quantitative Analyst - WF](https://www.linkedin.com/in/bryan506/)
 
