@@ -1,1 +1,0 @@
-Javad Vahdat Atashgah [Test Solutions](https://vahdatjavad.github.io/ecotourism-test/)
