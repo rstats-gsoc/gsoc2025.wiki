@@ -20,7 +20,7 @@ surveys of risk-based and behavioral theories, and practical insights.
 
 You will use some functions found in popular `R` in finance packages such as `FactorAnalytics` and 
 `PerformanceAnalytics`. While extremely helpful, these packages do not completely construct factors, variables, or features
-which is the aim of this project. Making this work open source stands to help a large cross section of those working in the industry as well as hobbyists who want to gain a deeper understanding of these methods. 
+which is the aim of this project. Making this work open source stands to help a large cross-section of those working in the industry and hobbyists who want to gain a deeper understanding of these methods. 
 
 
 # Details of the `Expected Returns` project
@@ -47,37 +47,37 @@ Students engaged in this project will obtain a deeper understanding of:
 [Replication Process in Finance](https://github.com/bkelly-lab/ReplicationCrisis/tree/master/Analysis)
 
 
-## Approaches to Dynamic asset weighting examples
+Details of Your Coding Project
 
-Hou, Kewei and Mo, Haitao and Xue, Chen and Zhang, Lu (2016). _Which Factors?_
+The 8-week short coding period will prioritize development in the following areas:
+Core Functions
 
+    Factor Construction: Development of functions to build widely recognized financial factors (e.g., Fama-French three-factor model) from scratch.
+    Data Management: Creation of utilities for efficient data preprocessing, normalization, and alignment, particularly for financial time series data.
 
-**Value-oriented equity selection**, chapter 12.
+Documentation
 
-Asness, Clifford and Frazzini, Andrea (2012). _The devil in HML's details_
+    Documentation for Chen and Zimmermann's naming convention
+    Documentation for multiple data providers (i.e. eodhd.com, Bloomberg) field names to Bryan Kelly's naming convention
+    Vignettes with test cases with FactorAnalytics R library
+    Vignettes with test cases with ExpectedReturns R library
 
-Asness, Clifford S. and Moskowitz, Tobias J. and Pedersen, Lasse Heje (2013). _Value and momentum everywhere_
+Testing
 
+    Comprehensive unit testing for every major function and to test factors to ensure code quality and reliability.
+    Validate tests to create an R package on CRAN
 
-**Commodity Momentum and trend following**, Chapter 14.
+Expected Impact
 
-Moskowitz, Tobias J and Ooi, Yao Hua and Pedersen, Lasse Heje (2012). _Time Series Momentum_
+We aim to enhance the toolkit available for financial factor research. This project will democratize access to sophisticated factor replication methodologies, empowering a broader segment of the academic and professional finance community to conduct rigorous, reproducible research. FactorFactory is poised to set new standards for transparency and methodological rigor in financial research, fostering innovation and encouraging a deeper, more critical engagement with financial models and theories.
 
-Balts, Kosowski (2012). _Demystifying Time-Series Momentum Strategies: Volatility Estimators, Trading Rules and Pairwise Correlations_
-
-Balts, Kosowski (2013). _Momentum Strategies in Futures Marketsand Trend-Following Funds_
-
-Ari Levine, Yao Hua Ooi, Matthew P. Richardson, Caroline Sasseville (2016).
-_Commodities for the Long Run_
-
-***...and more!***
 
 ### Steps for this project:
 
 * Read the texts referenced above
 * Get familiar with the [ExpectedReturns project](https://github.com/JustinMShea/ExpectedReturns/tree/master/vignettes).
 * Create factor constructor functions for all papers listed above, ie feature engineering in ML parlance.
-* Add Unit tests using the `tinytest` R package, throughout the course of creating and testing your functions.
+* Add Unit tests using the `tinytest` R package throughout the course of creating and testing your functions.
 
 
 # Mentors
@@ -88,7 +88,7 @@ to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
 published many R packages, among the most downloaded for quantitative finance, and has been a 
 GSOC administrator from 2008-present.
-- [Harry He, Phd - Researcher](https://www.linkedin.com/in/harryziyuhe/) 
+- [Harry He, Phd - Researcher](https://github.com/harryziyuhe) 
 - [Bryan Rodriguez, Quantitative Analyst - WF](https://www.linkedin.com/in/bryan506/)
 
 
@@ -121,7 +121,6 @@ example.
 
 
 
-
 ## Solutions of tests
 
-Students, please post a link to your test results here.
+Students, please post a link to your GitHub here. Email us your test results and ping us on Linked!
