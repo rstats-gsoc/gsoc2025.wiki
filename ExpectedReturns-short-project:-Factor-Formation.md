@@ -1,10 +1,10 @@
-# Background
+## Introduction
 
 In this project, you shall reproduce work related to concepts referenced in
 [Investing Amid Low Expected Returns](https://www.aqr.com/Learning-Center/Investing-Amid-Low-Expected-Returns/Book-Excerpt-Investing-Amid-Low-Expected-Returns) by [Antti Ilmanen](https://www.aqr.com/About-Us/OurFirm/Antti-Ilmanen).
  
 
-# Related work
+## Related work
 
 You will use some functions found in popular `R` in finance packages such as 
 `FactorAnalytics` and `PerformanceAnalytics`. While extremely helpful, these 
@@ -15,7 +15,7 @@ academic researchers and those working who want to gain a deeper understanding
 of these methods. 
 
 
-# Details of the `Expected Returns Factor Formation` project
+## Details of the `Expected Returns Factor Formation` project
 
 This will be a series of functions to create a factor analysis framework 
 researchers can use to input data, and construct any factor they wish.
@@ -32,42 +32,43 @@ Students engaged in this project will obtain a deeper understanding of:
 - 4. Factor Analysis & Active Portfolio Management  
 
 
-Repositories containing existing work useful for porting functions to R
+### Repositories containing existing work useful for porting functions to R
 
 - [Open source cross-sectional asset pricing repository](https://github.com/OpenSourceAP/CrossSection)
 - [Replication Process in Finance](https://github.com/bkelly-lab/ReplicationCrisis/tree/master/Analysis)
 - [FactorFactory](https://github.com/cdldl/FactorFactory)
 
-Data Sources 
+### Data Sources 
 
 - [QUANTkiok, Financial Data that moves markets](https://quantkiosk.com/)
 - [Refinitiv Workspace](https://www.lseg.com/en/data-analytics/products/workspace)
 
-Details of Your Coding Project
+## Details of Your Coding Project
 
 The 8-week short coding period will prioritize development in the following areas:
-Core Functions
+
+### Core Functions
 
 - Data Management: Creation of utilities for efficient data processing, normalization, and alignment of financial time series data.
 - Factor Construction: Development of functions to build equity factors from financial data sources such as form 10k.
 
-Documentation
+### Documentation
 
 - Documentation for Chen and Zimmermann's naming convention
 - Documentation for multiple data providers, field names to Bryan Kelly's naming convention
 - Vignettes with test cases with FactorAnalytics R library
 - Vignettes with test cases with ExpectedReturns R library
 
-Testing
+### Testing
 
 - Comprehensive unit testing for every major function and to test factors to ensure code quality and reliability.
 
-Expected Impact
+### Expected Impact
 
 We aim to enhance the toolkit available for financial factor research. This project will democratize access to sophisticated factor replication methodologies, empowering a broader segment of the academic and professional finance community to conduct rigorous, reproducible research.
 
 
-### Steps for this project:
+## Steps for this project:
 
 * Read the texts referenced above
 * Get familiar with the [ExpectedReturns project](https://github.com/JustinMShea/ExpectedReturns/tree/master/vignettes).
@@ -75,7 +76,7 @@ We aim to enhance the toolkit available for financial factor research. This proj
 * Add Unit tests using the `tinytest` R package throughout the course of creating and testing your functions.
 
 
-# Mentors
+## Mentors
 
 - EVALUATING MENTOR [Justin M. Shea, Senior Lecturer & Prop trading member](https://www.linkedin.com/in/justinmshea/)
 author of `neverhpfilter`, and `wooldridge` R packages. Contributor
@@ -88,9 +89,9 @@ GSOC administrator from 2008-present.
 - [Bryan Rodriguez, Quantitative Analyst - WF](https://www.linkedin.com/in/bryan506/)
 
 
-# Student-developer
+## Student-developer
 
-## Applying and tests
+### Applying and tests
 
 Firstly, please reach out to mentors directly with questions. We would love to chat with you and gauge your interest in the project.
 
@@ -118,6 +119,6 @@ If so, please include it as an example.
 
 
 
-## Solutions of tests
+### Solutions of tests
 
 Students, please post a link to your GitHub here. Email us your test results and ping us on Linked!
