@@ -27,6 +27,9 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Refining the R Dev Container]]          | 350           | Need contributor                  | H Turner, I Emsley, A Shirdhankar                          | bash                 |
 | [[Interactive diagnostics for NLDR visualizations]] | 350 | Need contributor | U Laa, EK Lee | |
 | [[ChatR: R Expert Chatbot]] | 350 | Need contributor | M Lawrence, G Becker | English |
+| [[ExpectedReturns: Factor Formation]] | 175 | Need contributor | J Shea, B Peterson, H He, B Rodriguez, E Biceroglu | English |
+
+ 
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
