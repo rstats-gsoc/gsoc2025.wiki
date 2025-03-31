@@ -1,32 +1,24 @@
 # Background
 
 In this project, you shall reproduce work related to concepts referenced in
-[Expected Returns: _An Investors Guide to Harvesting Market Rewards_](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727) by 
-[Antti Ilmanen](https://www.aqr.com/About-Us/OurFirm/Antti-Ilmanen).
+[Investing Amid Low Expected Returns](https://www.aqr.com/Learning-Center/Investing-Amid-Low-Expected-Returns/Book-Excerpt-Investing-Amid-Low-Expected-Returns) by [Antti Ilmanen](https://www.aqr.com/About-Us/OurFirm/Antti-Ilmanen).
  
-From the Description;
-
-> This comprehensive reference delivers a toolkit for harvesting market rewards 
-from a wide range of investments. Written by a world-renowned industry expert, 
-the reference discusses how to forecast returns under different parameters. 
-Expected returns of major asset classes, investment strategies, and the effects 
-of underlying risk factors, such as growth, inflation, liquidity, and different 
-risk perspectives, are also explained. Judging expected returns requires 
-balancing historical returns with both theoretical considerations and current 
-market conditions. Expected Returns provides extensive empirical evidence, 
-surveys of risk-based and behavioral theories, and practical insights.
 
 # Related work
 
-You will use some functions found in popular `R` in finance packages such as `FactorAnalytics` and 
-`PerformanceAnalytics`. While extremely helpful, these packages do not completely construct factors, variables, or features
-which is the aim of this project. Making this work open source stands to help a large cross-section of those working in the industry and hobbyists who want to gain a deeper understanding of these methods. 
+You will use some functions found in popular `R` in finance packages such as 
+`FactorAnalytics` and `PerformanceAnalytics`. While extremely helpful, these 
+packages do not completely construct factors, variables, or features from the
+underlying financial data of a security master or universe, which is the aim 
+of this project. Making this work open source aims to improve efficiency of 
+academic researchers and those working who want to gain a deeper understanding 
+of these methods. 
 
 
-# Details of the `Expected Returns` project
+# Details of the `Expected Returns Factor Formation` project
 
-This will be a series of functions to create a factor analysis framework researchers can use to input data, 
-and construct any factor they wish.
+This will be a series of functions to create a factor analysis framework 
+researchers can use to input data, and construct any factor they wish.
 
 Mentors will guide your understanding of the topic, support the learning of good 
 practices in software development for quantitative finance using `R`, and 
@@ -34,42 +26,45 @@ provide quality market data for testing & validating these approaches.
 
 Students engaged in this project will obtain a deeper understanding of:  
  
-- 1. Developing R packages
-- 2. Creating variables for statistical or machine learning analysis
-- 3. Factor Analysis & Active Portfolio Management  
-- 4. How can researchers use a factor analysis framework to input data and construct any factor they wish
+- 1. Writing high quality R functions for forming Factors
+- 2. Testing, validating, and replicating work
+- 3. Developing R packages, including documentation
+- 4. Factor Analysis & Active Portfolio Management  
 
 
-# Repositories containing existing work useful for porting functions to R
+Repositories containing existing work useful for porting functions to R
 
-[Open source cross-sectional asset pricing repository](https://github.com/OpenSourceAP/CrossSection)
+- [Open source cross-sectional asset pricing repository](https://github.com/OpenSourceAP/CrossSection)
+- [Replication Process in Finance](https://github.com/bkelly-lab/ReplicationCrisis/tree/master/Analysis)
+- [FactorFactory](https://github.com/cdldl/FactorFactory)
 
-[Replication Process in Finance](https://github.com/bkelly-lab/ReplicationCrisis/tree/master/Analysis)
+Data Sources 
 
-[FactorFactory](https://github.com/cdldl/FactorFactory)
+- [QUANTkiok, Financial Data that moves markets](https://quantkiosk.com/)
+- [Refinitiv Workspace](https://www.lseg.com/en/data-analytics/products/workspace)
 
 Details of Your Coding Project
 
 The 8-week short coding period will prioritize development in the following areas:
 Core Functions
 
-    Factor Construction: Development of functions to build widely recognized financial factors (e.g., Fama-French three-factor model) from scratch.
-    Data Management: Creation of utilities for efficient data preprocessing, normalization, and alignment, particularly for financial time series data.
+- Data Management: Creation of utilities for efficient data processing, normalization, and alignment of financial time series data.
+- Factor Construction: Development of functions to build equity factors from financial data sources such as form 10k.
 
 Documentation
 
-    Documentation for Chen and Zimmermann's naming convention
-    Documentation for multiple data providers, field names to Bryan Kelly's naming convention
-    Vignettes with test cases with FactorAnalytics R library
-    Vignettes with test cases with ExpectedReturns R library
+- Documentation for Chen and Zimmermann's naming convention
+- Documentation for multiple data providers, field names to Bryan Kelly's naming convention
+- Vignettes with test cases with FactorAnalytics R library
+- Vignettes with test cases with ExpectedReturns R library
 
 Testing
 
-    Comprehensive unit testing for every major function and to test factors to ensure code quality and reliability.
+- Comprehensive unit testing for every major function and to test factors to ensure code quality and reliability.
 
 Expected Impact
 
-We aim to enhance the toolkit available for financial factor research. This project will democratize access to sophisticated factor replication methodologies, empowering a broader segment of the academic and professional finance community to conduct rigorous, reproducible research. 
+We aim to enhance the toolkit available for financial factor research. This project will democratize access to sophisticated factor replication methodologies, empowering a broader segment of the academic and professional finance community to conduct rigorous, reproducible research.
 
 
 ### Steps for this project:
@@ -89,6 +84,7 @@ to `PerformanceAnalytics` and `FactorAnalytics` packages. justin.shea@gmail.com
 published many R packages, among the most downloaded for quantitative finance, and has been a 
 GSOC administrator from 2008-present.
 - [Harry He, Phd - Researcher](https://github.com/harryziyuhe) 
+- [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
 - [Bryan Rodriguez, Quantitative Analyst - WF](https://www.linkedin.com/in/bryan506/)
 
 
@@ -115,9 +111,10 @@ install_github("braverock/FactorAnalytics")
 2. **Intermediate:** Check the files in the `vignettes` directory and find one that doesn't build and identify bugs.
 Message the authors privately with issues you would open (don't post this publicly).
 
-3. **Harder:** Reflect on the steps above. How do you interpret the statistical estimates of the vignettes that are working for you?
-In addition, was there any repetitious code in the vignette that may be written as a function for future use? If so, please include it as an 
-example.
+3. **Harder:** Reflect on the steps above. Of the vignettes that rendered for you, 
+how do you interpret the statistical estimates of the models? In addition, is there 
+any repetitious code that may be written as a function for future use? 
+If so, please include it as an example.
 
 
 
