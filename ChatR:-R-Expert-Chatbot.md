@@ -39,3 +39,4 @@ Contributors, please post a link to your test results here.
 - Afraaz Ali, [GITHUB PROFILE](https://github.com/afraazali001), [EASY TEST](https://github.com/afraazali001/CHATBOT/)
 - Mayank Yadav, [Github](https://github.com/Mayank85Y), [Solutions to all tests](https://github.com/Mayank85Y/ChatR_Test)
 - Jason Adika Tanuwijaya, [Github](https://github.com/SusuLegend), [Solution Easy, Medium, Hard](https://github.com/SusuLegend/GSOC_ChatR)
+- Jegadit Sakthi Saravanan, [Github](https://github.com/RulerOfEternalNight), [Solution Write-ups](https://github.com/RulerOfEternalNight/ChatR_tests)
