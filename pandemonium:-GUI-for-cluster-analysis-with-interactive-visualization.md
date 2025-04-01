@@ -40,4 +40,3 @@ Contributors, please post a link to your test results here.
   RESULTS.
 1. Divendra Yadav, [GitHub Profile](https://github.com/Divendra2006),[Easy Solution](https://github.com/Divendra2006/pandemonium1),[Medium Solution](https://github.com/Divendra2006/pandemonium1),[Hard Solution](https://github.com/uschiLaa/pandemonium/pull/1)
 2. Gabriel Mccoy, [GitHub Profile](https://github.com/GabrielMccoy),[Easy Solution](https://github.com/GabrielMccoy/GSOC-pandemonium),[Medium Solution](https://github.com/GabrielMccoy/GSOC-pandemonium),[Hard Solution](https://github.com/uschiLaa/pandemonium/pull/2)
-3. Rajneesh Yadav, [GitHub Profile](https://github.com/rajneesh-yadav-ISI),[Easy Solution](https://github.com/rajneesh-yadav-ISI/pandemonium-test/blob/main/Esol.md)
