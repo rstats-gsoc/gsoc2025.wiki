@@ -62,7 +62,7 @@ Contact to verify:
 
 ** Schedule Conflicts:
 
-Please list any schedule conflict that will interfere with you treating your proposed R GCoC project as a full time job in the summer.  If you are applying to other internships, or have other commitments, list them.
+Please list any schedule conflict that will interfere with you treating your proposed R GsoC project as a full time job in the summer.  If you are applying to other internships, or have other commitments, list them.
 
 ** Mentors
 
