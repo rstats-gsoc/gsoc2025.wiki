@@ -122,3 +122,5 @@ If so, please include it as an example.
 ### Solutions of tests
 
 Students, please post a link to your GitHub here. Email us your test results and ping us on LinkedIn!
+
+Al Pakrosnis - https://github.com/apakr
