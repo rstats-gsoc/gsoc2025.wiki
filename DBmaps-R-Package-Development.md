@@ -60,6 +60,6 @@ Contributors, please post a link to your test results here.
 3. Akshat Maurya, [GitHub Profile](https://github.com/akshat09867), [Test Results](https://github.com/akshat09867/DBmap)
 4. Disha Davey, [GitHub Profile](https://github.com/Dishdavey21), [Test Results](https://github.com/Dishdavey21/DBMAP)
 5. Yue(Zelda) Zhang, [GitHub Profile](https://github.com/roelno), [Test Results](https://github.com/roelno/DBmaps-tests-solution)
-6. Moses Kamau Chege, [GitHub Profile](https://github.com/thugge254), [Test Results](https://github.com/thugge254/R-DataTable-Merge-Tests)
+6. Moses Kamau Chege, [GitHub Profile](https://github.com/thugge254), [Test Results](https://github.com/thugge254/DBmaps-R-Package-Development)
 
 Please do not edit this footer! Instead click Edit button in upper right.
