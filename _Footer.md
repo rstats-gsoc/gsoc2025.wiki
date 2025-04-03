@@ -1,0 +1,1 @@
+Jose Calatayud Mateu, [GitHub](https://github.com/jcalataiut), [Solutions tasks](https://github.com/jcalataiut/Google/tree/main/Dirichlet_process)
