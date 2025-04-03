@@ -61,5 +61,6 @@ Contributors, please post a link to your test results here.
 4. Disha Davey, [GitHub Profile](https://github.com/Dishdavey21), [Test Results](https://github.com/Dishdavey21/DBMAP)
 5. Yue(Zelda) Zhang, [GitHub Profile](https://github.com/roelno), [Test Results](https://github.com/roelno/DBmaps-tests-solution)
 6. Moses Kamau Chege, [GitHub Profile](https://github.com/thugge254), [Test Results](https://github.com/thugge254/DBmaps-R-Package-Development)
+7. Huu Phuc Tran, [GitHub Profile](https://github.com/phuc-trann), [Test Results](https://github.com/phuc-trann/DBmaps)
 
 Please do not edit this footer! Instead click Edit button in upper right.
