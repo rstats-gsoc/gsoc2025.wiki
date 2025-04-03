@@ -78,3 +78,4 @@ Contributors, please post a link to your test results here.
 - Vaibhav M, [GitHub](https://github.com/vai-man), [Test Results](https://github.com/Vai-Man/test-solutions-for-dirichletprocess/tree/main/easy-test)
 - Priyanshu Tiwari, [GitHub](https://github.com/plato-12), [Test Results](https://github.com/plato-12/gsoc-25-tasks)
 - Wenjie Lan, [GitHub](https://github.com/YancyLan), [Test Results](https://github.com/YancyLan/Test_Result_Dirichletprocess)
+- Jose Calatayud Mateu, [GitHub](https://github.com/jcalataiut), [Results](https://github.com/jcalataiut/Google/tree/main/Dirichlet_process)
