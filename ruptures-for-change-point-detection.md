@@ -25,10 +25,10 @@ there are drawbacks to existing R/python packages.
 
 The goal of this project is to re-implement classic (binary
 segmentation) and state-of-the-art (PELT, FPOP) change-point detection
-in C++ which can be interfaced with R (and eventually Python).
+in modern C++ (using, for instance, [Armadillo](https://arma.sourceforge.net)), which can be interfaced with R (and eventually Python).
 
 - Re-implement core algorithms in C++
-  - common distributions (normal, poisson, ...)
+  - common distributions (normal, Poisson, ...)
   - Dynamic programming 
     - PELT for multi-variate data.
 	- FPOP for uni-variate data.
@@ -44,21 +44,43 @@ Ruptures is extremely popular so this project could have a large impact.
 
 ## Mentors
 
-Contributors, please contact mentors below after completing at least one
+Contributors, please contact the mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Charles Truong is the maintainer of ruptures in Python.
+- EVALUATING MENTOR: [Charles Truong](charles.doffy.net) is the maintainer of ruptures in Python.
 - Toby Hocking <toby.hocking@r-project.org> is the author of numerous
-  R packages, and has been mentor/admin for R-GSOC since 2013.
+  R packages, and has been a mentor/admin for R-GSOC since 2013.
 
 ## Tests
 
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
-- Easy: TODO
-- Medium: TODO
-- Hard: TODO
+- Easy: Write an R function `getCumsum`
+    - Input is $X$, an array of size TxD containing doubles.
+    - Output is $Y$, an array of size (T+1)xD such that the first row is filled with 0s and $Y[i] = \sum_{j<i} X[j]$.
+    - Write a C++ implementation using [Armadillo](https://arma.sourceforge.net) and a R wrapper using [RcppArmadillo](https://cran.r-project.org/web/packages/RcppArmadillo/index.html).
+- Medium: Write a C++ class `Cost`
+    - This class is constructed from a double array $X$ of size TxD.
+    - Add a member function `double eval(int start, int end)` which returns $\sum_{t=\text{start}}^{\text{end}-1} \left\| X[t] - m\right\|^2$ where $\|\cdot\|$ is the Euclidean norm and $m$ is the empirical mean of $X$ on the segment $[i, j[$.
+- Hard: Write an efficient `Cost::eval` function with constant time complexity. Use the following relations to precompute relevant quantities.
+
+$$
+\sum_{t=\text{start}}^{\text{end}-1} || X[t] - m ||^2 = \left(\sum_{t} \left\| X[t] \right\|^2\right) - \left(\left\| \sum_{t} X[t] \right\|^2 / (\text{end}-\text{star})\right)
+$$
+
+and
+
+
+$$
+\sum_{t=\text{start}}^{\text{end}-1} \left\| X[t] \right\|^2 = \left(\sum_{t=1}^{\text{end}-1} \left\| X[t] \right\|^2 \right) - \left(\sum_{t=1}^{\text{start}-1} \left\| X[t] \right\|^2 \right) 
+$$
+
+and
+
+$$
+\sum_{t=\text{start}}^{\text{end}-1}  X[t] = \left(\sum_{t=1}^{\text{end}-1}  X[t]  \right) - \left(\sum_{t=1}^{\text{start}-1} X[t] \right).
+$$
 
 ## Solutions of tests
 
