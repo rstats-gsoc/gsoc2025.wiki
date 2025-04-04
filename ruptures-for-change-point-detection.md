@@ -66,7 +66,7 @@ contacting the mentors above.
 - Hard: Write an efficient `Cost::eval` function with constant time complexity. Use the following relations to precompute relevant quantities.
 
 $$
-\sum_{t=\text{start}}^{\text{end}-1} || X[t] - m ||^2 = \left(\sum_{t} \left\| X[t] \right\|^2\right) - \left(\left\| \sum_{t} X[t] \right\|^2 / (\text{end}-\text{star})\right)
+\sum_{t=\text{start}}^{\text{end}-1} \left\| X[t] - m \right\|^2 = \left(\sum_{t} \left\| X[t] \right\|^2\right) - \left(\left\| \sum_{t} X[t] \right\|^2 / (\text{end}-\text{star})\right)
 $$
 
 and
