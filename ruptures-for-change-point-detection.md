@@ -58,7 +58,7 @@ contacting the mentors above.
 
 - Easy: Write an R function `getCumsum`
     - Input is $X$, an array of size TxD containing doubles.
-    - Output is $Y$, an array of size (T+1)xD such that the first row is filled with 0s and $Y[i] = \sum_{j<i} X[j]$.
+    - Output is $Y$, an array of size (T+1)xD such that the first row is filled with 0s and $Y[i] = \sum_{j<i} X[j]$. Here, $Y[i]$ is the i-th row of $Y$.
     - Write a C++ implementation using [Armadillo](https://arma.sourceforge.net) and a R wrapper using [RcppArmadillo](https://cran.r-project.org/web/packages/RcppArmadillo/index.html).
 - Medium: Write a C++ class `Cost`
     - This class is constructed from a double array $X$ of size TxD.
