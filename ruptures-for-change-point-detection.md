@@ -85,5 +85,7 @@ $$
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+
+
+Minh Long Nguyen | [Github](https://github.com/edelweiss611428/) | [Solutions for all 3 tests](https://github.com/edelweiss611428/ruptures/)
+
