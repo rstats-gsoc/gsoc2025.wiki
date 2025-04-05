@@ -57,6 +57,7 @@ Contributors, please post a link to your test results here.
 3. Vaibhav Manihar, [Github](https://github.com/vai-man), [Test Solutions](https://github.com/Vai-Man/grepreaper-dev)
 4. Aastik Narang, [Github](https://github.com/aastikn), [Test Results](https://github.com/aastikn/grepreaper/blob/main/README.md)
 5. Jiayi Guo, [Github](https://github.com/jiayiguo0801), [Test Results](https://github.com/jiayiguo0801/gsoc-test-grepreaper-R-Package-Development/tree/main)
+6. Atharv Raskar, [GitHub Profile](https://github.com/atharv-1511), [Test Results](https://github.com/atharv-1511/grepreaper)
 
 
 Please do not edit this footer! Instead click Edit button in upper right.
