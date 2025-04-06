@@ -29,7 +29,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ChatR: R Expert Chatbot]] | 350 | Need contributor | M Lawrence, G Becker | English |
 | [[Expected Returns: Factor Formation]] | 175 | Need contributor | J Shea, B Peterson, H He, B Rodriguez, E Biceroglu | |
 | [[ruptures for change-point detection]] | 350 | Need contributor | C Truong, TD Hocking |  C++|
-
+| [[Modern-time-series-estimation]] | 350 | Need contributor | R Killick, CM Gallagher | |
  
 
 Project ideas have a 'Status' column which describes the current
