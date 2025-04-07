@@ -63,7 +63,7 @@ Contributors, please complete one or more of the following tests before reaching
   Implement a Kalman filter and smoother in C++ for a univariate DLM using `RcppArmadillo`, and compare the results with those from the [dlm package](https://CRAN.R-project.org/package=dlm) in R.
   
 - **Medium Test:**  
-  Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, `rexal`) in R/C++ using the formulation from Yan & Kottas (2017).
+  Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, `rexal`) in R/C++ using the formulation from [Yan & Kottas (2017)](https://arxiv.org/abs/1701.05666).
 
 - **Hard Test:**  
   Develop a Bayesian dynamic quantile regression model using Variational Bayes (VB) with Laplace/Delta approximations for non-conjugate parameters. Validate your implementation against models from `dynquant`, `bayesQR`, or `qrjoint`.
