@@ -49,7 +49,7 @@ Contributors, please get in touch with the mentors below after completing at lea
 
 | Mentor            | Role                   | Email                                    | Institution                  |
 |-------------------|------------------------|------------------------------------------|------------------------------|
-| **Raquel Barata**  | Evaluating Mentor              | [[rbaratamasar@mpc.edu](mailto:rbaratamasar@mpc.edu)](mailto:[rbaratamasar@mpc.edu](mailto:rbaratamasar@mpc.edu))                    | Monterey Peninsula College, USA   |
+| **Raquel Barata**  | Evaluating Mentor              | [rbaratamasar@mpc.edu](mailto:rbaratamasar@mpc.edu)                    | Monterey Peninsula College, USA   |
 | **Rebecca Killick** | Co-Mentor      | [r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk) | Lancaster University, UK     |
 
 
