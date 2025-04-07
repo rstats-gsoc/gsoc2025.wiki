@@ -78,7 +78,6 @@ Contributors, please complete one or more of the following tests before reaching
 
 - **Medium Test:**  
   Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, `rexal`) in R/C++ using the theoretical formulation from Yan & Kottas (2017).  
-  [Examine Task Easy on GitHub](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy).
 
 - **Hard Test:**  
   Develop a Bayesian dynamic quantile regression model using Variational Bayes (VB) with Laplace/Delta approximations for non-conjugate parameters. Validate your implementation against models from `dynquant`, `bayesQR`, or `qrjoint`.
