@@ -41,3 +41,4 @@ Contributors, please post a link to your test results here.
 - Jason Adika Tanuwijaya, [Github](https://github.com/SusuLegend), [Solution Easy, Medium, Hard](https://github.com/SusuLegend/GSOC_ChatR)
 - Jegadit Sakthi Saravanan, [Github](https://github.com/RulerOfEternalNight), [Solution Write-ups](https://github.com/RulerOfEternalNight/ChatR_tests)
 - David Baruch N. AKPOVI, [Profile](https://github.com/Neriya98), [Solutions to test](https://github.com/Neriya98/gsoc-r-project)
+- Muhammad Fatir, [Test Solutions](https://github.com/mfatir-y/chatr-gsoc-2025)
