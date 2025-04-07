@@ -64,9 +64,8 @@ Contributors, please complete one or more of the following tests before reaching
   
 - **Medium Test:**  
   Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, `rexal`) in R/C++ using the formulation from [Yan & Kottas (2017)](https://arxiv.org/abs/1701.05666).
-
 - **Hard Test:**  
-  Develop a Bayesian dynamic quantile regression model using Variational Bayes (VB) with Laplace/Delta approximations for non-conjugate parameters. Validate your implementation against models from `dynquant`, `bayesQR`, or `qrjoint`.
+  Develop a Bayesian dynamic quantile regression model using Variational Bayes (VB) with [Laplace/Delta approximations for non-conjugate parameters](https://arxiv.org/abs/1209.4360). Validate your implementation against models from `dynquant`, `bayesQR`, or `qrjoint`.
 
 Please post links to your GitHub test results for review.
 
