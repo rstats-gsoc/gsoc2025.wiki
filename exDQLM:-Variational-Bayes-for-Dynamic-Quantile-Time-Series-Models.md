@@ -1,8 +1,8 @@
 ## Background
 
-Time series modeling is central to climate, economics, and hydrology forecasting applications. Traditional mean-based inference methods often fail to capture dynamic behavior at the distribution tails. **Quantile regression** offers a robust alternative by modeling various points in the response distribution. However, efficient, fully Bayesian, and scalable methods for dynamic quantile regression remain limited in R.
+Time series modeling is at the heart of many forecasting applications, including climate, economics, and hydrology. However, traditional methods often focus on mean-based inference, which is limited in capturing dynamic behavior at the tails of the distribution. Quantile regression provides a more robust alternative, allowing users to model any part of a response distribution. Bayesian quantile regression is gaining traction across fields such as climate science, finance, and hydrology for its ability to model conditional distributions beyond the mean response. Despite its growing importance, there is limited software for efficient, fully Bayesian, and scalable dynamic quantile regression for time series data.
 
-The **exDQLM** package—leveraging the Extended Asymmetric Laplace (exAL) distribution and Dynamic Linear Models (DLMs)—provides a Bayesian framework for time-varying quantile estimation. This project will enhance exDQLM by incorporating Variational Bayes (VB) inference, C++ acceleration, and multivariate support to produce a state-of-the-art tool for dynamic quantile regression.
+The exDQLM package—based on the Extended Asymmetric Laplace (exAL) distribution and Dynamic Linear Models (DLMs)—addresses this gap by offering a Bayesian framework for time-varying quantile modeling. This project aims to expand and optimize the package by incorporating improvements on its Variational Bayes (VB) inference, C++ acceleration, and multivariate support, making exDQLM a robust tool for both researchers and practitioners.
 
 ---
 
@@ -35,19 +35,17 @@ This project will extend exDQLM into a comprehensive framework for **Bayesian dy
 
 ## Expected Impact
 
-The enhanced exDQLM package will serve as a robust tool for:
+The improvements on the `exDQLM` package will serve as a robust tool for:
 
 - **Environmental Modeling:** Forecasting extreme weather and hydrological events.
 - **Finance:** Estimating tail risks and Value-at-Risk measures.
 - **Health Economics:** Modeling extremes in treatment outcomes and cost distributions.
 
-Its combination of state-space modeling, efficient VB inference, and C++ acceleration will offer a competitive and innovative solution for Bayesian time series analysis in R.
-
 ---
 
 ## Mentors
 
-Contributors, please contact the mentors below after completing at least one test:
+Contributors, please get in touch with the mentors below after completing at least one test:
 
 | Mentor            | Role                   | Email                                    | Institution                  |
 |-------------------|------------------------|------------------------------------------|------------------------------|
