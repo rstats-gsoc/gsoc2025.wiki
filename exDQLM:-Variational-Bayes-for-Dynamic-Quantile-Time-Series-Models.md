@@ -12,7 +12,7 @@ The **exDQLM** package—leveraging the Extended Asymmetric Laplace (exAL) distr
 |------------|----------------|-----------------------------------------------|-----------------------------------------------------|
 | **quantreg**  | Frequentist  | Robust quantile regression                   | Lacks dynamic Bayesian methods                      |
 | **bayesQR**   | Bayesian     | Bayesian quantile regression for cross-sectional data | Limited support for time dynamics                    |
-| **dynquant**  | Dynamic      | Time-dependent quantile estimation           | Not fully Bayesian and scalability issues           |
+| **dynquant**  | Frequentist      | Time-dependent quantile estimation           |  Limited modelling features and scalability issues           |
 
 None of the existing packages fully address dynamic, Bayesian, and multivariate quantile regression in a scalable and modular fashion.
 
