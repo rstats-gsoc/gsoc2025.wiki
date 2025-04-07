@@ -89,4 +89,5 @@ Contributors, please post a link to your test results here.
 
 Minh Long Nguyen | [Github](https://github.com/edelweiss611428/) | [Solutions for all 3 tests](https://github.com/edelweiss611428/ruptures/)  
 Dev Goel | [Github](https://github.com/corsairier/) | [Solutions](https://github.com/corsairier/ruptures_GSoC_Tests)
+Olivier Boulant | [Github](https://github.com/oboulant) | [Solutions](https://github.com/oboulant/gsoc-2025-ruptures)
 
