@@ -91,7 +91,7 @@ Please post links to your GitHub test results for review.
 
 - **Antonio Aguirre** – [GitHub: AntonioAPDL](https://github.com/AntonioAPDL)  
   - **Easy Test:** Pending
-  - **Medium Test:** [exAL Implementation](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy)    
+  - **Medium Test:** [exAL Implementation](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_medium)    
   - **Hard Test:** In-Progress
 
 ---
