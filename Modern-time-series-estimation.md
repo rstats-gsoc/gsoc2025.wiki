@@ -62,3 +62,4 @@ package should pass all CRAN checks (but do not submit to CRAN!).  Use the --as-
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- [Andrea-S-8/GSOC-Modern-Time-Series-Estimation](https://github.com/Andrea-S-8/GSOC-Modern-Time-Series-Estimation)
