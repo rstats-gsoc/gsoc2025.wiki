@@ -8,9 +8,9 @@ The `exDQLM` package—based on the **Extended Asymmetric Laplace (exAL)** distr
 
 Bayesian quantile regression tools in R are somewhat fragmented. Packages like:
 
-- [`[quantreg](https://cran.r-project.org/package=quantreg)`](https://CRAN.R-project.org/package=quantreg) provide robust frequentist quantile regression;
-- [`[bayesQR](https://cran.r-project.org/package=bayesQR)`](https://CRAN.R-project.org/package=bayesQR) offers Bayesian quantile regression for cross-sectional data;
-- [`[dynquant](https://github.com/shihchengyen/dynquant)`](https://github.com/shihchengyen/dynquant) enables fast estimation for dynamic models but lacks Bayesian inference.
+- [`quantreg`](https://cran.r-project.org/package=quantreg)(https://CRAN.R-project.org/package=quantreg) provide robust frequentist quantile regression;
+- [`bayesQR`](https://cran.r-project.org/package=bayesQR)(https://CRAN.R-project.org/package=bayesQR) offers Bayesian quantile regression for cross-sectional data;
+- [`dynquant`](https://github.com/shihchengyen/dynquant)(https://github.com/shihchengyen/dynquant) enables fast estimation for dynamic models but lacks Bayesian inference.
 
 None of the above supports **dynamic**, **Bayesian**, and **multivariate** quantile regression in a **scalable** and **modular** fashion.
 
