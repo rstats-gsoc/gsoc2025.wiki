@@ -51,8 +51,9 @@ Contributors, please contact the mentors below after completing at least one tes
 
 | Mentor            | Role                   | Email                                    | Institution                  |
 |-------------------|------------------------|------------------------------------------|------------------------------|
-| **Rebecca Killick** | Evaluating Mentor      | [r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk) | Lancaster University, UK     |
-| **Raquel Barata**  | Co-Mentor              | [rxb875@psu.edu](mailto:rxb875@psu.edu)                    | Penn State University, USA   |
+| **Raquel Barata**  | Evaluating Mentor              | [rxb875@psu.edu](mailto:rxb875@psu.edu)                    | Penn State University, USA   |
+| **Rebecca Killick** | Co-Mentor      | [r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk) | Lancaster University, UK     |
+
 
 ---
 
@@ -88,7 +89,6 @@ Please post links to your GitHub test results for review.
 |-------------------------------|---------------------------------------------------------------------------------------|
 | **CRAN Package:** exDQLM        | [exDQLM on CRAN](https://cran.r-project.org/package=exDQLM)                              |
 | **Technical Report:** UCSC-SOE-21-10 | [UCSC-SOE-21-10 (PDF)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf) |
-| **R-GSoC Official Page**      | [R GSoC 2025 Projects](https://github.com/rstats-gsoc/gsoc2025/wiki/table-of-proposed-coding-projects) |
 
 ---
 
@@ -96,7 +96,7 @@ Please post links to your GitHub test results for review.
 
 We invite motivated contributors to join us in refining and expanding the **exDQLM** package. If you are passionate about Bayesian statistics, time series analysis, and high-performance computing, this project is an excellent opportunity to contribute to a state-of-the-art tool.
 
-For any questions or to express interest, please reach out directly to the mentors.
+If you have any questions or want to express interest, please contact the mentors directly.
 
 ---
 
