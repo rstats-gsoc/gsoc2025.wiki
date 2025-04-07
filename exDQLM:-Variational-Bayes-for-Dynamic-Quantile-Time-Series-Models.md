@@ -1,91 +1,124 @@
-## Background
+# R GSoC 2025 Application: Fast and Flexible Dynamic Quantile Inference: exDQLM
 
-Bayesian quantile regression is gaining traction across fields like climate science, finance, and hydrology for its ability to model conditional distributions beyond the mean. However, despite its growing relevance, there is currently no efficient, fully Bayesian, and scalable R package that supports **dynamic quantile regression for time series data**.
+## Project Information
 
-The `exDQLM` package—based on the **Extended Asymmetric Laplace (exAL)** distribution and **Dynamic Linear Models (DLMs)**—addresses this need. Developed by Raquel Barata, `exDQLM` introduces **Bayesian time-varying quantile modeling** via state-space methods. This project aims to expand and optimize the package by incorporating **Variational Bayes (VB)** inference, **C++ acceleration**, and **multivariate support**—making `exDQLM` a go-to tool for practitioners and researchers alike.
-
-## Related work
-
-Bayesian quantile regression tools in R are somewhat fragmented. Packages like:
-
-- [`quantreg`](https://cran.r-project.org/package=quantreg)(https://CRAN.R-project.org/package=quantreg) provide robust frequentist quantile regression;
-- [`bayesQR`](https://cran.r-project.org/package=bayesQR)(https://CRAN.R-project.org/package=bayesQR) offers Bayesian quantile regression for cross-sectional data;
-- [`dynquant`](https://github.com/shihchengyen/dynquant)(https://github.com/shihchengyen/dynquant) enables fast estimation for dynamic models but lacks Bayesian inference.
-
-None of the above supports **dynamic**, **Bayesian**, and **multivariate** quantile regression in a **scalable** and **modular** fashion.
-
-`exDQLM` stands out by supporting sequential learning via **Kalman filter-based updates**, and it is ready to be expanded with **fast variational inference** and **parallel quantile estimation**.
-
-## Details of your coding project
-
-This project will extend the `exDQLM` package into a robust and modular framework for **Bayesian quantile regression** in time series settings. You'll contribute to:
-
-- Implementing **Variational Bayes (VB)** inference via Laplace/Delta approximation (Wang & Blei, 2012) in R and C++.
-- Implementing **Kalman filter and smoother algorithms** in C++ (`RcppArmadillo`) for dynamic latent state updates.
-- Adding **parallel quantile estimation** using `RcppParallel`.
-- Introducing a **Posterior Predictive Quantile Synthesis (PPQS)** method for **non-crossing quantiles**.
-- Extending support for **multivariate time series models**.
-- Designing modular APIs compatible with `rstan`, `bayesplot`, and `tidyverse`.
-- Adding vignettes, unit tests, and benchmarking.
-
-This will result in a fast, flexible, and extensible package suitable for researchers working with time-evolving distributions and uncertain environments.
-
-## Expected impact
-
-This project will empower the R ecosystem with a modern tool for **Bayesian time series quantile regression**, useful in areas such as:
-
-- **Environmental modeling** (e.g., extreme rainfall, river discharge forecasting),
-- **Finance** (e.g., Value-at-Risk estimation),
-- **Health economics** (e.g., modeling costs and treatment outcomes).
-
-By combining theoretical rigor, computational speed, and user-friendly design, this project will fill a gap in the Bayesian time series modeling landscape.
-
-## Mentors
-
-Contributors, please contact mentors below after completing at least one test.
-- **EVALUATING MENTOR:** Raquel Barata – [[rxb875@psu.edu](mailto:rxb875@psu.edu)](mailto:rxb875@psu.edu), creator of `exDQLM`, Ph.D. in Statistics from UCSC, instructor at Penn State.
-
-- **CO-MENTOR:** Rebecca Killick – [[r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk)](mailto:r.killick@lancaster.ac.uk), Professor at Lancaster University, R package author and long-time R-GSoC mentor.
-## Tests
-
-Please complete one or more of the following tests before reaching out to mentors:
-
-- **Easy:**  
-  Implement and validate the `exAL` distribution in R or C++ (density, cdf, quantile, and sampler). You may follow Yan & Kottas (2017) for the theoretical formulation. See [[example](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy)](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy).
-
-- **Medium:**  
-  Implement a Kalman filter and smoother in C++ for a univariate DLM. Expose it to R via `RcppArmadillo` and compare with the output from the [`[dlm](https://cran.r-project.org/package=dlm)`](https://CRAN.R-project.org/package=dlm) package.
-
-- **Hard:**  
-  Implement a **Bayesian dynamic quantile regression** model via **Variational Bayes**, using the Laplace/Delta approximation for non-conjugate priors. Validate your implementation against existing models from `dynquant`, `bayesQR`, or `qrjoint`.
-
-You may also check [[Barata et al. (2022)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf) for model background.
-
-## Solutions of tests
-
-Please post links to your [GitHub](https://github.com/AntonioAPDL) with your test solutions here.
-
-- Antonio Aguirre – [GitHub](https://github.com/AntonioAPDL) –  
-  [[Easy Test](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy)](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy) |  
-  Medium Test: Pending |  
-  Hard Test: Pending
+- **Project Title:** Fast and Flexible Dynamic Quantile Inference: exDQLM
+- **Short Title (≤30 chars):** exDQLM: Dynamic Quantile Modeling
+- **Project Idea Page:** [Insert URL] (to be updated)
 
 ---
 
-**More information about the package:**  
-- CRAN: [[exDQLM](https://cran.r-project.org/package=exDQLM)](https://cran.r-project.org/package=exDQLM)  
-- Paper: [[Technical Report UCSC-SOE-21-10 (PDF)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf)  
-- GitHub Repository: [https://github.com/AntonioAPDL/GSoC-2025](https://github.com/AntonioAPDL/GSoC-2025)
+## Background
+
+Bayesian quantile regression is gaining traction across fields such as climate science, finance, and hydrology for its ability to model conditional distributions beyond the mean. Despite its growing importance, there is currently no efficient, fully Bayesian, and scalable R package that supports dynamic quantile regression for time series data.
+
+The `exDQLM` package—based on the Extended Asymmetric Laplace (exAL) distribution and Dynamic Linear Models (DLMs)—addresses this gap by offering a Bayesian framework for time-varying quantile modeling. This project aims to expand and optimize the package by incorporating Variational Bayes (VB) inference, C++ acceleration, and multivariate support, making `exDQLM` a robust tool for both researchers and practitioners.
+
+---
+
+## Related Work
+
+Existing R packages for quantile regression include:
+- [`quantreg`](https://CRAN.R-project.org/package=quantreg), which provides robust frequentist quantile regression,
+- [`bayesQR`](https://CRAN.R-project.org/package=bayesQR), offering Bayesian quantile regression for cross-sectional data,
+- [`dynquant`](https://github.com/shihchengyen/dynquant), which supports dynamic quantile estimation but does not implement a fully Bayesian framework.
+
+None of these packages fully addresses dynamic, Bayesian, and multivariate time series quantile regression in a scalable, modular, and efficient manner.
+
+---
+
+## Details of the Coding Project
+
+This project will extend the `exDQLM` package into a comprehensive framework for Bayesian dynamic quantile regression. The enhancements include:
+
+- **Variational Bayes (VB) Inference:**  
+  Implement VB inference using Laplace/Delta approximations for non-conjugate priors. This will enable fast and scalable posterior updates.
+  
+- **C++ Acceleration:**  
+  Leverage `Rcpp` and `RcppParallel` to implement core computational routines (e.g., Kalman filtering and smoothing) in C++ for improved performance.
+  
+- **Modular Design:**  
+  Decompose the model into distinct components for trend, seasonality, and regression. Each component will have its own evolution and observation matrices, which are then combined into a complete state-space model.
+  
+- **Posterior Predictive Quantile Synthesis (PPQS):**  
+  Develop a method to synthesize multiple quantile estimates into a coherent posterior predictive distribution, ensuring non-crossing quantiles.
+  
+- **Multivariate Extensions:**  
+  Expand the framework to handle multivariate time series, enabling joint quantile estimation for multiple response variables.
+  
+- **Documentation and Testing:**  
+  Include comprehensive documentation, unit tests, and vignettes to ensure reproducibility and ease of use.
+
+---
+
+## Expected Impact
+
+The enhanced `exDQLM` package will provide a cutting-edge tool for dynamic quantile regression with applications in:
+
+- **Environmental Modeling:** Forecasting extreme weather events and hydrological extremes.
+- **Finance:** Estimating tail risk and Value-at-Risk measures.
+- **Health Economics:** Modeling treatment outcomes and cost distributions.
+
+By combining state-space modeling, efficient VB inference, and C++ acceleration, this project will deliver a highly competitive and innovative tool for Bayesian time series analysis in R.
+
+---
+
+## Mentors
+
+Contributors, please contact the mentors below after completing at least one test:
+
+- **Evaluating Mentor:**  
+  **Rebecca Killick** – [r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk)  
+  Visiting Professor at Lancaster University; experienced R package developer and long-time R-GSoC mentor.
+
+- **Co-Mentor:**  
+  **Raquel Barata** – [rxb875@psu.edu](mailto:rxb875@psu.edu)  
+  Creator of `exDQLM`, Ph.D. in Statistics from UCSC, and instructor at Penn State.
+
+---
+
+## Tests
+
+Contributors, please complete one or more of the following tests before reaching out to the mentors:
+
+- **Easy Test:**  
+  Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, `rexal`) in R/C++ using the theoretical formulation from Yan & Kottas (2017).  
+  [Examine Task Easy on GitHub](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy).
+
+- **Medium Test:**  
+  Implement a Kalman filter and smoother in C++ for a univariate Dynamic Linear Model (DLM) using `RcppArmadillo`, and compare the results with those from the [`dlm`](https://CRAN.R-project.org/package=dlm) package in R.
+
+- **Hard Test:**  
+  Develop a Bayesian dynamic quantile regression model using Variational Bayes (VB) with Laplace/Delta approximations for non-conjugate parameters. Validate your implementation against models from `dynquant`, `bayesQR`, or `qrjoint`.
+
+Please post links to your GitHub test results for review.
+
+---
+
+## Solutions of Tests
+
+- **Antonio Aguirre** – [GitHub: AntonioAPDL](https://github.com/AntonioAPDL)  
+  - **Easy Test:** [exAL Implementation](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_easy)  
+  - **Medium Test:** Pending  
+  - **Hard Test:** Pending
+
+---
+
+## Additional Information
+
+- **CRAN Package:** [exDQLM on CRAN](https://cran.r-project.org/package=exDQLM)
+- **Technical Report:** [UCSC-SOE-21-10 (PDF)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf)
+- **GSoC Official Page:** [Google Summer of Code](https://summerofcode.withgoogle.com/)
+- **Project Repository:** [https://github.com/AntonioAPDL/GSoC-2025](https://github.com/AntonioAPDL/GSoC-2025)
 
 ---
 
 ## Final Notes
 
-This project is ideal for contributors who enjoy working at the intersection of **Bayesian statistics**, **computational methods**, and **efficient software design**. You'll gain hands-on experience in:
+This project represents a significant advancement in dynamic quantile regression by integrating Bayesian inference with efficient C++ computations. We invite motivated contributors to join us in refining and expanding the `exDQLM` package. If you are passionate about Bayesian statistics, time series analysis, and high-performance computing, this project is an excellent opportunity to contribute to a state-of-the-art tool.
 
-- **Probabilistic modeling**
-- **High-performance computing**
-- **Open-source development**
-- **Bayesian machine learning**
+For any questions or to express interest, please contact the mentors directly.
 
-We're excited to work with you. Reach out after completing at least one test and let’s enhance Bayesian quantile modeling in R together!
+---
+
+Feel free to edit this page as needed. We look forward to collaborating with you and enhancing Bayesian dynamic quantile regression in R!
