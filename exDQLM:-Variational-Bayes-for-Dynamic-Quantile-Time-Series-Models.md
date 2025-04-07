@@ -43,10 +43,9 @@ By combining theoretical rigor, computational speed, and user-friendly design, t
 ## Mentors
 
 Contributors, please contact mentors below after completing at least one test.
+- **EVALUATING MENTOR:** Raquel Barata – [[rxb875@psu.edu](mailto:rxb875@psu.edu)](mailto:rxb875@psu.edu), creator of `exDQLM`, Ph.D. in Statistics from UCSC, instructor at Penn State.
 
-- **EVALUATING MENTOR:** Rebecca Killick – [[r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk)](mailto:r.killick@lancaster.ac.uk), Professor at Lancaster University, R package author and long-time R-GSoC mentor.
-- **MENTOR:** Raquel Barata – [[rxb875@psu.edu](mailto:rxb875@psu.edu)](mailto:rxb875@psu.edu), creator of `exDQLM`, Ph.D. in Statistics from UCSC, instructor at Penn State.
-
+- **CO-MENTOR:** Rebecca Killick – [[r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk)](mailto:r.killick@lancaster.ac.uk), Professor at Lancaster University, R package author and long-time R-GSoC mentor.
 ## Tests
 
 Please complete one or more of the following tests before reaching out to mentors:
