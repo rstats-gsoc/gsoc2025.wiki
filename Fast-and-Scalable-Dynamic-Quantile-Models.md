@@ -57,7 +57,7 @@ We invite experienced mentors to support this project. If you are interested in 
 | **Mentor**           | **Role**                | **Email**                                 | **Institution**                          |
 |----------------------|-------------------------|-------------------------------------------|------------------------------------------|
 |     | Evaluating Mentor       | [](mailto:) |           |
-|   |                | [](mailto:) | Lancaster University, UK                 |
+|   |      Co-Mentor             | [](mailto:) |                |
 
 *Mentors, if you would like to add yourself as well, please feel free to update this section with your details.*
 
