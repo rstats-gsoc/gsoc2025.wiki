@@ -91,3 +91,4 @@ Contributors, please post a link to your test results here.
   RESULTS.
 - Sagnik Mandal , https://github.com/criticic , [EASY](https://github.com/criticic/r-testing-workflow-task/blob/master/.github/scripts/minify.sh) , [MEDIUM](https://github.com/criticic/r-testing-workflow-task/blob/master/.github/workflows/minify.yaml)
 - Priyanshu Yadav ,https://github.com/tech0priyanshu , https://github.com/tech0priyanshu/r-package-ci-optimization
+- Anthony Zhang, https://github.com/antzed, [EASY and MEDIUM](https://gist.github.com/Antzed/771dac927d0999fe6a87882cadc20300)
