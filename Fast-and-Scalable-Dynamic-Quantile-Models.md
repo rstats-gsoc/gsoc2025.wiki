@@ -1,100 +1,117 @@
+Welcome! This project aims to extend and optimize the exDQLM package, a Bayesian framework for dynamic quantile regression, incorporating improvements in Variational Bayes inference, C++ acceleration, and multivariate support.
+
+---
+
 ## Background
 
-Time series modeling is at the heart of many forecasting applications, including climate, economics, and hydrology. However, traditional methods often focus on mean-based inference, which is limited in capturing dynamic behavior at the tails of the distribution. Quantile regression provides a more robust alternative, allowing users to model any part of a response distribution. Bayesian quantile regression is gaining traction across fields such as climate science, finance, and hydrology for its ability to model conditional distributions beyond the mean response. Despite its growing importance, there is limited software for efficient, fully Bayesian, and scalable dynamic quantile regression for time series data.
+Time series modeling is crucial for forecasting in fields such as climate, economics, hydrology, and finance. Traditional methods generally focus on mean-based inference, which can be insufficient for capturing the complex dynamics of the tails of a distribution. **Quantile regression** offers a robust alternative by enabling analysis across the entire conditional distribution.  
 
-The exDQLM package—based on the Extended Asymmetric Laplace (exAL) distribution and Dynamic Linear Models (DLMs)—addresses this gap by offering a Bayesian framework for time-varying quantile modeling. This project aims to expand and optimize the package by incorporating improvements on its Variational Bayes (VB) inference, C++ acceleration, and multivariate support, making exDQLM a robust tool for both researchers and practitioners.
+**Bayesian dynamic quantile regression** has emerged as a powerful tool, but existing software often lacks scalability, comprehensive Bayesian modeling, and efficient computational frameworks. The **exDQLM** package, based on the Extended Asymmetric Laplace (exAL) distribution and Dynamic Linear Models (DLMs), directly addresses these challenges by providing a fully Bayesian, state-space framework for time-varying quantile estimation.
 
 ---
 
 ## Related Work
 
-| Package    | Approach       | Features                                      | Limitations                                         |
-|------------|----------------|-----------------------------------------------|-----------------------------------------------------|
-| **quantreg**  | Frequentist  | Robust quantile regression                   | Lacks dynamic Bayesian methods                      |
-| **bayesQR**   | Bayesian     | Bayesian quantile regression for cross-sectional data | Limited support for time dynamics                    |
-| **dynquant**  | Frequentist      | Time-dependent quantile estimation           |  Limited modelling features and scalability issues           |
+Below is a comparison of existing R packages along with their main features and limitations:
 
-None of the existing packages fully address dynamic, Bayesian, and multivariate quantile regression in a scalable and modular fashion.
+| **Package**   | **Approach**         | **Features**                                      | **Limitations**                                       |
+|---------------|----------------------|---------------------------------------------------|-------------------------------------------------------|
+| **quantreg**  | Frequentist          | Robust quantile regression                        | Lacks dynamic Bayesian methods                        |
+| **bayesQR**   | Bayesian             | Bayesian quantile regression for cross-sectional data| Limited support for time dynamics                     |
+| **dynquant**  | Frequentist          | Time-dependent quantile estimation                | Does not provide a full Bayesian framework            |
+| **exDQLM**   | Bayesian + DLMs       | Fully Bayesian dynamic quantile regression; state-space modeling; VB inference; C++ acceleration; multivariate support | Under active development; further validation needed   |
 
 ---
 
 ## Details of the Coding Project
 
-This project will extend exDQLM into a comprehensive framework for **Bayesian dynamic quantile regression** by:
+This project will transform **exDQLM** into a comprehensive framework for **Bayesian dynamic quantile regression**, incorporating the following improivements:
 
-| Area of Improvement | Description |
-|------------------|-------------|
-| **Variational Bayes (VB) Inference** | Implement VB inference using Laplace/Delta approximations for non-conjugate priors to enable fast, scalable posterior updates. |
-| **C++ Acceleration** | Use `Rcpp` and `RcppParallel` to implement core routines (e.g., Kalman filtering and smoothing) in C++ for enhanced performance. |
-| **Modular Design** | Decompose the model into distinct components (trend, seasonality, regression) with individual evolution and observation matrices, then combine them into a complete state-space model. |
-| **Posterior Predictive Quantile Synthesis (PPQS)** | Synthesize multiple quantile estimates into a coherent posterior predictive distribution, ensuring non-crossing quantiles. |
-| **Multivariate Extensions** | Extend the framework to handle multivariate time series for joint quantile estimation. |
-| **Documentation and Testing** | Provide comprehensive documentation, unit tests, and vignettes for reproducibility and ease of use. |
+| **Area of Improvement**                     | **Description**                                                                                                  |
+|---------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| **Variational Bayes (VB) Inference**        | Implement VB inference using Laplace/Delta approximations for non-conjugate priors, enabling fast posterior updates. |
+| **C++ Acceleration**                        | Utilize `Rcpp` and `RcppParallel` to develop core routines (e.g., Kalman filtering and smoothing) in C++ for superior performance.  |
+| **Modular Design**                          | Decompose the model into trend, seasonal, and regression components—each with its own evolution and observation matrices—then combine them into a unified state-space model. |
+| **Posterior Predictive Quantile Synthesis (PPQS)** | Synthesize multiple quantile estimates into a coherent posterior predictive distribution while ensuring non-crossing quantiles.             |
+| **Multivariate Extensions**                 | Extend support to multivariate time series for joint quantile estimation across multiple responses.                 |
+| **Hyperparameter Specification**            | Define informative priors: inverse gamma for sigma and a truncated location–scale Student's t–distribution for gamma, with three hyperparameters. |
+| **Discount Factor Matrix**                  | Implement discount factors to adaptively update the evolution covariance in the state-space model.                   |
+| **Comprehensive Testing & Documentation**   | Provide detailed documentation, unit tests, and vignettes to ensure reproducibility and ease of use.                  |
 
 ---
 
 ## Expected Impact
 
-The improvements on the `exDQLM` package will serve as a robust tool for:
+The refined **exDQLM** package will have a broad impact, making robust Bayesian dynamic quantile regression accessible for:
 
-- **Environmental Modeling:** Forecasting extreme weather and hydrological events.
-- **Finance:** Estimating tail risks and Value-at-Risk measures.
-- **Health Economics:** Modeling extremes in treatment outcomes and cost distributions.
-
----
-
-## Mentors
-
-Contributors, please get in touch with the mentors below after completing at least one test:
-
-| Mentor            | Role                   | Email                                    | Institution                  |
-|-------------------|------------------------|------------------------------------------|------------------------------|
-| **Raquel Barata**  | Evaluating Mentor              | [rbaratamasar@mpc.edu](mailto:rbaratamasar@mpc.edu)                    | Monterey Peninsula College, USA   |
-| **Rebecca Killick** | Co-Mentor      | [r.killick@lancaster.ac.uk](mailto:r.killick@lancaster.ac.uk) | Lancaster University, UK     |
-
+- **Environmental Modeling:** Enhancing forecasting accuracy for extreme weather and hydrological events.
+- **Finance:** Better estimating tail risks and calculating Value-at-Risk (VaR) through dynamic quantile methods.
+- **Health Economics:** Modeling treatment outcomes and cost distributions more reliably under uncertainty.
 
 ---
 
-## Tests
+## Mentors & Call for Mentors
 
-Contributors, please complete one or more of the following tests before reaching out to the mentors:
+We invite experienced mentors to support this project. If you are interested in mentoring or have suggestions regarding the project, please add your details below.
+
+| **Mentor**           | **Role**                | **Email**                                 | **Institution**                          |
+|----------------------|-------------------------|-------------------------------------------|------------------------------------------|
+|     | Evaluating Mentor       | [](mailto:) |           |
+|   |                | [](mailto:) | Lancaster University, UK                 |
+
+*Mentors, if you would like to add yourself as well, please feel free to update this section with your details.*
+
+---
+
+## Tests for Contributors
+
+To apply, potential contributors should complete one or more of the following tests:
 
 - **Easy Test:**  
-  Implement a Kalman filter and smoother in C++ for a univariate DLM using `RcppArmadillo`, and compare the results with those from the [dlm package](https://CRAN.R-project.org/package=dlm) in R.
-  
-- **Medium Test:**  
-  Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, `rexal`) in R/C++ using the formulation from [Yan & Kottas (2017)](https://arxiv.org/abs/1701.05666).
-- **Hard Test:**  
-  Develop a Bayesian dynamic quantile regression model using Variational Bayes (VB) with [Laplace/Delta approximations for non-conjugate parameters](https://arxiv.org/abs/1209.4360). Validate your implementation against models from `dynquant`, `bayesQR`, or `qrjoint`.
+  Develop a Kalman filter and smoother in C++ using `RcppArmadillo` for a univariate DLM and compare the results with those obtained from the [dlm](https://CRAN.R-project.org/package=dlm) package in R.
 
-Please post links to your GitHub test results for review.
+- **Medium Test:**  
+  Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, and `rexal`) in R/C++ according to the formulation from [Yan & Kottas (2017)](https://arxiv.org/abs/1701.05666).
+
+- **Hard Test:**  
+  Create a fully Bayesian dynamic quantile regression model using Variational Bayes (VB) with Laplace/Delta approximations for non-conjugate parameters. Validate your model against existing solutions such as `dynquant`, `bayesQR`, and `qrjoint`.
+
+Please post links to your GitHub test results when you contact the mentors.
 
 ---
 
 ## Test Solutions
 
-- **Antonio Aguirre** – [GitHub: AntonioAPDL](https://github.com/AntonioAPDL)  
-  - **Easy Test:** Pending  
-  - **Medium Test:** [exAL Implementation](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_medium)  
-  - **Hard Test:** In-Progress
+| **Contributor Name**   | **GitHub Profile**                              | **Test Results**                                            |
+|------------------------|-------------------------------------------------|-------------------------------------------------------------|
+| **Antonio Aguirre**    | [AntonioAPDL](https://github.com/AntonioAPDL)   | - **Easy Test:** Pending<br/>- **Medium Test:** [exAL Implementation](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_medium)<br/>- **Hard Test:** In-progress |
 
 ---
 
-## Additional Information
+## Additional Resources
 
-| Resource                      | Link                                                                                  |
-|-------------------------------|---------------------------------------------------------------------------------------|
-| **CRAN Package:** exDQLM        | [exDQLM on CRAN](https://cran.r-project.org/package=exDQLM)                              |
-| **Technical Report:** UCSC-SOE-21-10 | [UCSC-SOE-21-10 (PDF)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf) |
+| **Resource**                                     | **Link**                                                                                           |
+|--------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| **CRAN Package: exDQLM**                         | [exDQLM on CRAN](https://cran.r-project.org/package=exDQLM)                                          |
+| **Technical Report (UCSC-SOE-21-10)**            | [UCSC-SOE-21-10 (PDF)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf) |
 
 ---
 
 ## Final Comments
 
-We invite motivated contributors to join us in refining and expanding the **exDQLM** package. If you are passionate about Bayesian statistics, time series analysis, and high-performance computing, this project is an excellent opportunity to contribute to a state-of-the-art tool.
+We are actively seeking motivated contributors and mentors for this project. We welcome your contributions and ideas to further refine and enhance **exDQLM**.
 
-If you have any questions or want to express interest, please contact the mentors directly.
+For any questions or to express interest, please get in touch with the contributor directly.  
+
+*Feel free to edit this page as needed.*
 
 ---
 
-*Feel free to edit this page as needed. We look forward to collaborating with you!*
+## Contact Information
+
+- **Contributor:** Antonio Aguirre  
+  - **Email:** [jaguir26@ucsc.edu](mailto:jaguir26@ucsc.edu) | [antonio.agprz@gmail.com](mailto:antonio.agprz@gmail.com)  
+  - **GitHub:** [AntonioAPDL](https://github.com/AntonioAPDL)  
+  - **Website:** [antonio-aguirre.com](https://antonio-aguirre.com)  
+
+---
