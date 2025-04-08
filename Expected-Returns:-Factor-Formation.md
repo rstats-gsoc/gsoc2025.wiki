@@ -128,3 +128,5 @@ Al Pakrosnis - https://github.com/apakr
 2) venom1204 - [github link](https://github.com/venom1204)
 
 3) Aayush – [Expected Returns Repo](https://github.com/theaayushg/gsoc2025-expected-returns-test)
+
+4) Mariam Iftikhar - [Github Link] (https://github.com/Mariam-iftikhar)
