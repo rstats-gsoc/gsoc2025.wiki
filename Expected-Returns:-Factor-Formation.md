@@ -130,3 +130,5 @@ Al Pakrosnis - https://github.com/apakr
 3) Aayush – [Expected Returns Repo](https://github.com/theaayushg/gsoc2025-expected-returns-test)
 
 4) Mariam Iftikhar - [Github Link](https://github.com/Mariam-iftikhar)
+
+5) Minhyong Lee - [Github Link](https://github.com/arctinn)
