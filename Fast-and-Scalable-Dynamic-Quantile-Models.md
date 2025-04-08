@@ -80,7 +80,7 @@ Contributors interested in working on this project should complete at least one 
 - Optimize computation using **robust matrix factorization techniques (Cholesky, QR, SVD)**.  
 
 #### **Medium: Implementation of the exAL Distribution in C++**
-- Implement the **Extended Asymmetric Laplace (exAL) distribution** in C++ following [**Yan & Kottas (2017)**](https://arxiv.org/abs/1701.05666).  
+- Implement the **Extended Asymmetric Laplace (exAL) distribution** in C++ following [Yan & Kottas (2017)](https://arxiv.org/abs/1701.05666).  
 - Implement and expose the following functions to R using `Rcpp`:  
    - `dexal(x, p0, mu, sigma, gamma, log = FALSE)`: Density function.  
    - `pexal(q, p0, mu, sigma, gamma, lower.tail = TRUE, log.p = FALSE)`: CDF function.  
@@ -91,7 +91,7 @@ Contributors interested in working on this project should complete at least one 
 
 #### Hard: Bayesian Dynamic Quantile Regression via VB 
 - Implement an univariate **Bayesian dynamic quantile regression** using the **exAL distribution** in R via **Variational Bayes (VB)**, following [Barata et al. (2022)](https://tr.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-21-10.pdf).  
-- Use **Laplace/Delta approximation** for VB inference of **non-conjugate parameters**, following [**Wang & Blei (2012)**](https://arxiv.org/abs/1209.4360).    
+- Use **Laplace/Delta approximation** for VB inference of **non-conjugate parameters**, following [Wang & Blei (2012)](https://arxiv.org/abs/1209.4360).    
 - Compare model performance and inference results against the **R package `dynquant`**.  
 - Validate **posterior convergence, quantile estimates, and parameter inference accuracy**.  
 
