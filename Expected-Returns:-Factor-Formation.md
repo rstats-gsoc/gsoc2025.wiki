@@ -126,3 +126,5 @@ Students, please post a link to your GitHub here. Email us your test results and
 Al Pakrosnis - https://github.com/apakr
 
 2) venom1204 - [github link](https://github.com/venom1204)
+
+3) Aayush – [Expected Returns Repo](https://github.com/theaayushg/gsoc2025-expected-returns-test)
