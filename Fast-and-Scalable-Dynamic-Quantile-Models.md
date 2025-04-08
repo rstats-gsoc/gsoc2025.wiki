@@ -62,7 +62,8 @@ We are actively seeking experienced mentors who can support this ambitious proje
 
 | Mentor Name | Role (Evaluating/Co-Mentor) | Email | Institution |
 |-------------|-----------------------------|-------|-------------|
-| _(Please add your details here)_ |  |  |  |
+| Raquel Barata | Evaluating Mentor | raquel.a.barata@gmail.com | Industry |
+| Rebecca Killick | Co-Mentor | r.killick@lancs.ac.uk | Lancaster University, UK |
 
 ---
 
