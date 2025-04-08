@@ -101,7 +101,7 @@ Contributors interested in working on this project should complete at least one 
 
 | Contributor Name | GitHub Profile | Test Status |
 |------------------|----------------|-------------|
-| **Antonio Aguirre** | [AntonioAPDL](https://github.com/AntonioAPDL) | ✔️ [**Medium Test Completed**](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_medium)<br>⌛ **Easy & Hard Tests In-Progress** |
+| **Antonio Aguirre** | [AntonioAPDL](https://github.com/AntonioAPDL) |  [**Medium Test Completed**](https://github.com/AntonioAPDL/GSoC-2025/tree/main/tasks/task_medium)<br>⌛ **Hard Tests In-Progress** |
 
 ---
 
