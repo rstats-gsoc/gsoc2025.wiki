@@ -80,7 +80,7 @@ Contributors interested in working on this project should complete at least one 
 - Optimize computation using **robust matrix factorization techniques (Cholesky, QR, SVD)**.  
 
 #### **Medium: Implementation of the exAL Distribution in C++**
-- Implement the **Extended Asymmetric Laplace (exAL) distribution** in C++ following [**Yan & Kottas (2017) exAL paper**](https://arxiv.org/abs/1701.05666).  
+- Implement the **Extended Asymmetric Laplace (exAL) distribution** in C++ following [**Yan & Kottas (2017)**](https://arxiv.org/abs/1701.05666).  
 - Implement and expose the following functions to R using `Rcpp`:  
    - `dexal(x, p0, mu, sigma, gamma, log = FALSE)`: Density function.  
    - `pexal(q, p0, mu, sigma, gamma, lower.tail = TRUE, log.p = FALSE)`: CDF function.  
