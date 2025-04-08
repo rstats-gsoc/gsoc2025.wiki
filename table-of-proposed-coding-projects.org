@@ -30,7 +30,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Expected Returns: Factor Formation]] | 175 | Need contributor | J Shea, B Peterson, H He, B Rodriguez, E Biceroglu | |
 | [[ruptures for change-point detection]] | 350 | Need contributor | C Truong, TD Hocking |  C++|
 | [[Modern-time-series-estimation]] | 350 | Need contributor | R Killick, CM Gallagher | |
-| [[Fast and Scalable Dynamic Quantile Models]] | 350 | Need Mentor | --- | C++ |
+| [[Fast and Scalable Dynamic Quantile Models]] | 350 | Contributor Identified | R Barata, R Killick | C++ |
  
 
 Project ideas have a 'Status' column which describes the current
