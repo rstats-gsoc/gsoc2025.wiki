@@ -12,14 +12,22 @@ Time series modeling is crucial for forecasting in fields such as climate, econo
 
 ## Related Work
 
-Below is a comparison of existing R packages along with their main features and limitations:
+The following table summarizes the features of existing R packages for quantile regression, highlighting how `exDQLM` improves upon prior approaches.  
 
-| **Package**   | **Approach**         | **Features**                                      | **Limitations**                                       |
-|---------------|----------------------|---------------------------------------------------|-------------------------------------------------------|
-| **quantreg**  | Frequentist          | Robust quantile regression                        | Lacks dynamic Bayesian methods                        |
-| **bayesQR**   | Bayesian             | Bayesian quantile regression for cross-sectional data| Limited support for time dynamics                     |
-| **dynquant**  | Frequentist          | Time-dependent quantile estimation                | Does not provide a full Bayesian framework            |
-| **exDQLM**   | Bayesian + DLMs       | Fully Bayesian dynamic quantile regression; state-space modeling; VB inference; C++ acceleration; multivariate support | Under active development; further validation needed   |
+| Feature                      | `quantreg` | `dynquant` | `SPQR` | `qrjoint` | `bayesQR` | `lqr`  | `exDQLM` |
+|------------------------------|------------|------------|--------|-----------|-----------|--------|----------|
+| **Frequentist Approach**     | ✅         | ✅         | ❌     | ✅        | ❌        | ✅     | ✅       |
+| **Bayesian Inference**       | ❌         | ❌         | ✅     | ✅        | ✅        | ❌     | ✅       |
+| **Time-Dependent Data**      | ❌         | ✅         | ❌     | ❌        | ❌        | ❌     | ✅       |
+| **Covariates**               | ✅         | ❌         | ✅     | ❌        | ✅        | ✅     | ✅       |
+| **Scalability (Large Data)** | ❌         | ✅         | ✅     | ❌        | ✅        | ✅     | ✅       |
+| **Non-Linear Regression**    | ✅         | ❌         | ✅     | ❌        | ❌        | ❌     | ❌       |
+| **Multivariate Response**    | ✅         | ❌         | ❌     | ❌        | ❌        | ❌     | ✅       |
+| **Missing Data Handling**    | ❌         | ❌         | ❌     | ❌        | ❌        | ✅     | ✅       |
+| **Non-Crossing Quantiles**   | ❌         | ❌         | ✅     | ✅        | ❌        | ❌     | ✅       |
+
+**Table Summary:**  
+The **existing methods** are often limited in scope, particularly for **dynamic, Bayesian, and scalable quantile estimation**. While `quantreg` is widely used for frequentist quantile regression, it lacks **Bayesian inference, dynamic updates, and non-crossing constraints**. Similarly, `dynquant` supports time-dependent quantiles but is **not Bayesian** and does not allow **multi-quantile synthesis**. `SPQR` and `qrjoint` provide **Bayesian** alternatives but lack **state-space modeling** for temporal data.  
 
 ---
 
@@ -37,6 +45,7 @@ This project will transform **exDQLM** into a comprehensive framework for **Baye
 | **Hyperparameter Specification**            | Define informative priors: inverse gamma for sigma and a truncated location–scale Student's t–distribution for gamma, with three hyperparameters. |
 | **Discount Factor Matrix**                  | Implement discount factors to adaptively update the evolution covariance in the state-space model.                   |
 | **Comprehensive Testing & Documentation**   | Provide detailed documentation, unit tests, and vignettes to ensure reproducibility and ease of use.                  |
+
 
 ---
 
