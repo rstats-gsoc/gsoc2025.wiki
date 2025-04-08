@@ -1,5 +1,5 @@
 
-This page seeks experienced **mentors** to collaborate on improving and extending the [`exDQLM`](https://cran.r-project.org/package=exDQLM) package, a Bayesian framework for dynamic quantile regression with an emphasis on scalability, Variational Bayes inference, and computational efficiency via C++ acceleration.
+This page seeks experienced **mentors** to collaborate on improving and extending the [`exDQLM`](https://cran.r-project.org/web/packages/exdqlm/index.html) package, a Bayesian framework for dynamic quantile regression with an emphasis on scalability, Variational Bayes inference, and computational efficiency via C++ acceleration.
 
 ---
 
