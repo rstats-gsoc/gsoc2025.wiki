@@ -15,7 +15,7 @@ Time series modeling is essential for accurate forecasting in areas such as clim
 
 The table below summarizes current R packages and demonstrates how the proposed improvements to `exDQLM` address existing gaps:
 
-| Feature                      | [`quantreg`](https://CRAN.R-project.org/package=quantreg) | [`dynquant`](https://github.com/shihchengyen/dynquant) | [`SPQR`](https://github.com/jbrea/SPQR) | [`qrjoint`](https://CRAN.R-project.org/package=qrjoint) | [`bayesQR`](https://CRAN.R-project.org/package=bayesQR) | [`lqr`](https://CRAN.R-project.org/package=lqr)  | [`exDQLM`](https://CRAN.R-project.org/package=exDQLM) |
+| Feature                      | [`quantreg`](https://CRAN.R-project.org/package=quantreg) | [`dynquant`](https://github.com/jstriaukas/dynquant) | [`SPQR`](https://github.com/stevengxu/SPQR) | [`qrjoint`](https://cran.r-project.org/web/packages/qrjoint/index.html) | [`bayesQR`](https://cran.r-project.org/web/packages/bayesQR/bayesQR.pdf) | [`lqr`](https://cran.r-project.org/web/packages/lqr/lqr.pdf)  | [`exDQLM`](https://cran.r-project.org/web/packages/exdqlm/index.html) |
 |------------------------------|------------|------------|--------|-----------|-----------|--------|----------|
 | Frequentist Approach         | ✔️         | ✔️         | ✖️     | ✔️        | ✖️        | ✔️     | ✔️       |
 | Bayesian Inference           | ✖️         | ✖️         | ✔️     | ✔️        | ✔️        | ✖️     | ✔️       |
