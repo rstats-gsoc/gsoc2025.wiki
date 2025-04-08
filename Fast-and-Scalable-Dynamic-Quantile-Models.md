@@ -72,18 +72,32 @@ We invite experienced mentors to support this project. If you are interested in 
 
 ---
 
-## Tests for Contributors
+## Tests 
 
 To apply, potential contributors should complete one or more of the following tests:
 
-- **Easy Test:**  
-  Develop a Kalman filter and smoother in C++ using `RcppArmadillo` for a univariate DLM and compare the results with those obtained from the [dlm](https://CRAN.R-project.org/package=dlm) package in R.
+#### **Medium: Implementation of the exAL Distribution in C++**
+- Implement the **Extended Asymmetric Laplace (exAL) distribution** in C++ following **Yan and Kottas (2017)**.  
+- Implement and expose the following functions to R using `Rcpp`:  
+   - `dexal(x, p0, mu, sigma, gamma, log = FALSE)`: Density function.  
+   - `pexal(q, p0, mu, sigma, gamma, lower.tail = TRUE, log.p = FALSE)`: CDF function.  
+   - `qexal(p, p0, mu, sigma, gamma, lower.tail = TRUE, log.p = FALSE)`: Quantile function.  
+   - `rexal(n, p0, mu, sigma, gamma)`: Random sampling function.  
+- Ensure numerical stability and efficiency of the C++ implementation.  
+- Validate implementation by comparing against **analytical properties**.  
 
-- **Medium Test:**  
-  Implement and validate the exAL distribution functions (`dexal`, `pexal`, `qexal`, and `rexal`) in R/C++ according to the formulation from [Yan & Kottas (2017)](https://arxiv.org/abs/1701.05666).
+#### **Easy: Kalman Filtering and Smoothing in C++**
+- Implement **Univariate Kalman Filtering (KF) and Kalman Smoothing (KS)** algorithms in C++.  
+- Develop an R interface via `Rcpp` and `RcppArmadillo`.  
+- Use the implementation to fit a **Normal Dynamic Linear Model (DLM)**.  
+- Compare results with the **R package `dlm`** to validate correctness.  
+- Optimize computation using **robust matrix factorization techniques (Cholesky, QR, SVD)**.  
 
-- **Hard Test:**  
-  Create a fully Bayesian dynamic quantile regression model using Variational Bayes (VB) with Laplace/Delta approximations for non-conjugate parameters. Validate your model against existing solutions such as `dynquant`, `bayesQR`, and `qrjoint`.
+#### Hard: Bayesian Dynamic Quantile Regression via VB 
+- Implement an univariate **Bayesian dynamic quantile regression** using the **exAL distribution** in R via **Variational Bayes (VB)**, following **Barata et al. (2022)**.  
+- Use **Laplace/Delta approximation** for VB inference of **non-conjugate parameters**, following **Wang and Blei (2012)**.    
+- Compare model performance and inference results against the **R package `dynquant`**.  
+- Validate **posterior convergence, quantile estimates, and parameter inference accuracy**.  
 
 Please post links to your GitHub test results when you contact the mentors.
 
