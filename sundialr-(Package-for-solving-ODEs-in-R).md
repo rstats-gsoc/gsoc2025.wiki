@@ -32,4 +32,4 @@ Contributors, please provide some examples of your R package development and C++
 ## Solution of Test
 
 - Dev Goel, [Solution](https://github.com/corsairier/sundialr/tree/gsoc_task)
-- Minhyong Lee, [Github Link]https://github.com/arctinn
+- Minhyong Lee, [Github Link](https://github.com/arctinn)
