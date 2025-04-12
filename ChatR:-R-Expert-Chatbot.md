@@ -43,3 +43,4 @@ Contributors, please post a link to your test results here.
 - David Baruch N. AKPOVI, [Profile](https://github.com/Neriya98), [Solutions to test](https://github.com/Neriya98/gsoc-r-project)
 - Muhammad Fatir, [Test Solutions](https://github.com/mfatir-y/chatr-gsoc-2025)
 - Elabonga Atuo, [Medium Test Solution](https://github.com/elabongaatuo/R-EXPERT-CHATBOT-TEST-SOLUTIONS)
+- Mohammad Kazimuddin,[https://github.com/kazimuddin](https://github.com/kazimuddin/chatR_GSOC2025)
