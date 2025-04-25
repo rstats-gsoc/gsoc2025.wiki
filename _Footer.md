@@ -1,1 +1,1 @@
-Jiayi Qian - [Github link](https://github.com/shirley-qian0803)
+Please do not edit this footer. Instead click Edit in the top right.
