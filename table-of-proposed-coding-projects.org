@@ -1,218 +1,194 @@
-<div id="wiki-body" class="gollum-org-content">
-              <div class="markdown-body">
-                <p>Mentors, please edit this wiki page, and add your ideas to the table below.</p>
-<p>Contributors, please look for a project that interests you in the table
-  below. Before emailing project mentors, please do at least one project
-  Test and post a link to your solution on the proposal’s wiki page.</p>
-<table role="table">
-  <tbody><tr>
-<th>Proposal</th>
-<th>Hours</th>
-<th>Status/Results</th>
-<th>Mentors</th>
-<th>Non-R languages?</th>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/MENTORS-COPY-THIS-TEMPLATE">MENTORS-COPY-THIS-TEMPLATE</a></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Animated-interactive-ggplots">Animated interactive ggplots</a></td>
-<td>175 or 350</td>
-<td>Need contributor</td>
-<td>TD Hocking, Y Fei</td>
-<td>JavaScript</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/time-dependent-constraints-in-gfpop">Time-dependent constraints in gfpop</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>V Runge, G Romano</td>
-<td>C++</td>
-</tr>
-  <tr>
-<td><a href="Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess">dirichletprocess improvements</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>Dean Markwick, TD Hocking</td>
-<td>?</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/data.table">data.table</a></td>
-<td>175 or 350</td>
-<td>Need contributor</td>
-<td>TD Hocking, A Chetia</td>
-<td>C</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/sundialr-%28Package-for-solving-ODEs-in-R%29">sundialr-(Package-for-solving-ODEs-in-R)</a></td>
-<td>175 or 350</td>
-<td>Need contributor</td>
-<td>S Nayak</td>
-<td>C/C++</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/r2sbml-%28An-interface-to-SBML-in-R%29">r2sbml-(An-interface-to-SBML-in-R)</a></td>
-<td>175 or 350</td>
-<td>Need contributor</td>
-<td>S Nayak</td>
-<td>C/C++</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/torchvision-in-R-improvements">torchvision in R improvements</a></td>
-<td>175 or 350</td>
-<td>Need contributor</td>
-<td>C Regouby, TD Hocking</td>
-<td>C++</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Optimizing-a-performance-testing-workflow-by-reusing-minified-R-package-versions-between-CI-runs">Optimizing a performance testing workflow by reusing minified R package versions between CI runs</a></td>
-<td>175</td>
-<td>Need contributor</td>
-<td>TD Hocking, Ani</td>
-<td>Shell</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Updates-in-VedicDateTime-R-Package">Updates in VedicDateTime R Package</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>ND Bokde, A Gupta</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/imputeTestbench-for-multivariate-time-series">imputeTestbench for multivariate time series</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>A Gupta, ND Bokde</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/DBmaps-R-Package-Development">DBmaps R Package Development</a></td>
-<td>175</td>
-<td>Need contributor</td>
-<td>D Shilane, TD Hocking</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/grepreaper-R-Package-Development">grepreaper R Package Development</a></td>
-<td>175</td>
-<td>Need contributor</td>
-<td>D Shilane, TD Hocking</td>
-<td>grep</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/spinebil%3A-Package-to-provide-diagnostics-for-projection-pursuit">spinebil: Package to provide diagnostics for projection pursuit</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>D Cook, J Leung, U Laa</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/ecotourism%3A-data-package-containing-tourism-records-and-endangered-wildlife-reports">ecotourism: data package containing tourism records and endangered wildlife reports</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>D Cook, L Cook</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Structured-covariance-matrices-for-lme4">Structured covariance matrices for lme4</a></td>
-<td>175 or 350</td>
-<td>Need contributor</td>
-<td>B Bolker, E Tanaka, M Jagan</td>
-<td>possibly some C++</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/pandemonium%3A-GUI-for-cluster-analysis-with-interactive-visualization">pandemonium: GUI for cluster analysis with interactive visualization</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>U Laa, G Valencia</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Enhancing-the-Jaya-R-Package-for-Efficient-Optimization">Enhancing the Jaya R Package for Efficient Optimization</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>V Tiwari, ND Bokde</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Refining-the-R-Dev-Container">Refining the R Dev Container</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>H Turner, I Emsley, A Shirdhankar</td>
-<td>bash</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Interactive-diagnostics-for-NLDR-visualizations">Interactive diagnostics for NLDR visualizations</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>U Laa, EK Lee</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/ChatR%3A-R-Expert-Chatbot">ChatR: R Expert Chatbot</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>M Lawrence, G Becker</td>
-<td>English</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Expected-Returns%3A-Factor-Formation">Expected Returns: Factor Formation</a></td>
-<td>175</td>
-<td>Need contributor</td>
-<td>J Shea, B Peterson, H He, B Rodriguez, E Biceroglu</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/ruptures-for-change-point-detection">ruptures for change-point detection</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>C Truong, TD Hocking</td>
-<td>C++</td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Modern-time-series-estimation">Modern-time-series-estimation</a></td>
-<td>350</td>
-<td>Need contributor</td>
-<td>R Killick, CM Gallagher</td>
-<td></td>
-</tr>
-  <tr>
-<td><a class="internal present" href="/rstats-gsoc/gsoc2025/wiki/Fast-and-Scalable-Dynamic-Quantile-Models">Fast and Scalable Dynamic Quantile Models</a></td>
-<td>350</td>
-<td>Contributor Identified</td>
-<td>R Barata, R Killick</td>
-<td>C++</td>
-</tr>
-</tbody></table>
-<p>Project ideas have a ‘Status’ column which describes the current
-  status of mentor and contributor interest.  Project ideas where no contributor
-  has yet contacted mentors should be listed as ‘need contributor’.
-  Project ideas where one or more potential contributors are communicating
-  with mentors should have a status of ‘potential contributors’. You can
-  still communicate your interest to mentors to apply to projects with
-  status “potential contributor” – that implies that there is another
-  contributor who has already shown some capability for that project (see
-  below for more details on how we evaluate applications). Projects that
-  need to identify another mentor (e.g. to find a mentor with a specific
-  skill, or from a different institution) should be marked with a status
-  of ‘need mentor’ and the idea page should provide details in the
-  ‘Mentors’ section.</p>
-<p>All contributor applications will be discussed by the R mentor community,
-  and proposals will be ranked considering factors such as quality,
-  difficulty, and impact for the R community.  Slots are a finite
-  resource granted to R by Google, and only the best proposals will get
-  chosen.  In prior years, R has received 4-5 times more applications
-  than slots, so application quality is key.</p>
-<p>Contributors, if you have an idea for an R package coding project that is
-  not listed above, please
-  <a href="https://groups.google.com/forum/#!forum/gsoc-r" rel="nofollow">try to find mentors
-  by posting a description of your project idea on the r-gsoc google
-  group</a>. If you find mentors, feel free to add your project idea to
-  this wiki. You should NOT submit any project applications to Google
-  without finding TWO mentors for your project proposal.</p>
+Mentors, please edit this wiki page, and add your ideas to the table below.
 
-              </div>
+Contributors, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project Test and post a link to your solution on the proposal’s wiki page.
+
+| <table role="table"> |
+|  | <tbody><tr> |
+|  | <th>Proposal</th> |
+|  | <th>Hours</th> |
+|  | <th>Status/Results</th> |
+|  | <th>Mentors</th> |
+|  | <th>Non-R languages?</th> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/MENTORS-COPY-THIS-TEMPLATE](https://github.com/rstats-gsoc/gsoc2025/wiki/MENTORS-COPY-THIS-TEMPLATE)">MENTORS-COPY-THIS-TEMPLATE</a></td> |
+|  | <td></td> |
+|  | <td></td> |
+|  | <td></td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Animated-interactive-ggplots](https://github.com/rstats-gsoc/gsoc2025/wiki/Animated-interactive-ggplots)">Animated interactive ggplots</a></td> |
+|  | <td>175 or 350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>TD Hocking, Y Fei</td> |
+|  | <td>JavaScript</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/time-dependent-constraints-in-gfpop](https://github.com/rstats-gsoc/gsoc2025/wiki/time-dependent-constraints-in-gfpop)">Time-dependent constraints in gfpop</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>V Runge, G Romano</td> |
+|  | <td>C++</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a href="[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess](https://github.com/rstats-gsoc/gsoc2025/wiki/table-of-proposed-coding-projects/Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess)">dirichletprocess improvements</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>Dean Markwick, TD Hocking</td> |
+|  | <td>?</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/data.table](https://github.com/rstats-gsoc/gsoc2025/wiki/data.table)">data.table</a></td> |
+|  | <td>175 or 350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>TD Hocking, A Chetia</td> |
+|  | <td>C</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/sundialr-%28Package-for-solving-ODEs-in-R%29](https://github.com/rstats-gsoc/gsoc2025/wiki/sundialr-%28Package-for-solving-ODEs-in-R%29)">sundialr-(Package-for-solving-ODEs-in-R)</a></td> |
+|  | <td>175 or 350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>S Nayak</td> |
+|  | <td>C/C++</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/r2sbml-%28An-interface-to-SBML-in-R%29](https://github.com/rstats-gsoc/gsoc2025/wiki/r2sbml-%28An-interface-to-SBML-in-R%29)">r2sbml-(An-interface-to-SBML-in-R)</a></td> |
+|  | <td>175 or 350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>S Nayak</td> |
+|  | <td>C/C++</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/torchvision-in-R-improvements](https://github.com/rstats-gsoc/gsoc2025/wiki/torchvision-in-R-improvements)">torchvision in R improvements</a></td> |
+|  | <td>175 or 350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>C Regouby, TD Hocking</td> |
+|  | <td>C++</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Optimizing-a-performance-testing-workflow-by-reusing-minified-R-package-versions-between-CI-runs](https://github.com/rstats-gsoc/gsoc2025/wiki/Optimizing-a-performance-testing-workflow-by-reusing-minified-R-package-versions-between-CI-runs)">Optimizing a performance testing workflow by reusing minified R package versions between CI runs</a></td> |
+|  | <td>175</td> |
+|  | <td>Need contributor</td> |
+|  | <td>TD Hocking, Ani</td> |
+|  | <td>Shell</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Updates-in-VedicDateTime-R-Package](https://github.com/rstats-gsoc/gsoc2025/wiki/Updates-in-VedicDateTime-R-Package)">Updates in VedicDateTime R Package</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>ND Bokde, A Gupta</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/imputeTestbench-for-multivariate-time-series](https://github.com/rstats-gsoc/gsoc2025/wiki/imputeTestbench-for-multivariate-time-series)">imputeTestbench for multivariate time series</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>A Gupta, ND Bokde</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/DBmaps-R-Package-Development](https://github.com/rstats-gsoc/gsoc2025/wiki/DBmaps-R-Package-Development)">DBmaps R Package Development</a></td> |
+|  | <td>175</td> |
+|  | <td>Need contributor</td> |
+|  | <td>D Shilane, TD Hocking</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/grepreaper-R-Package-Development](https://github.com/rstats-gsoc/gsoc2025/wiki/grepreaper-R-Package-Development)">grepreaper R Package Development</a></td> |
+|  | <td>175</td> |
+|  | <td>Need contributor</td> |
+|  | <td>D Shilane, TD Hocking</td> |
+|  | <td>grep</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/spinebil%3A-Package-to-provide-diagnostics-for-projection-pursuit](https://github.com/rstats-gsoc/gsoc2025/wiki/spinebil%3A-Package-to-provide-diagnostics-for-projection-pursuit)">spinebil: Package to provide diagnostics for projection pursuit</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>D Cook, J Leung, U Laa</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/ecotourism%3A-data-package-containing-tourism-records-and-endangered-wildlife-reports](https://github.com/rstats-gsoc/gsoc2025/wiki/ecotourism%3A-data-package-containing-tourism-records-and-endangered-wildlife-reports)">ecotourism: data package containing tourism records and endangered wildlife reports</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>D Cook, L Cook</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Structured-covariance-matrices-for-lme4](https://github.com/rstats-gsoc/gsoc2025/wiki/Structured-covariance-matrices-for-lme4)">Structured covariance matrices for lme4</a></td> |
+|  | <td>175 or 350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>B Bolker, E Tanaka, M Jagan</td> |
+|  | <td>possibly some C++</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/pandemonium%3A-GUI-for-cluster-analysis-with-interactive-visualization](https://github.com/rstats-gsoc/gsoc2025/wiki/pandemonium%3A-GUI-for-cluster-analysis-with-interactive-visualization)">pandemonium: GUI for cluster analysis with interactive visualization</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>U Laa, G Valencia</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Enhancing-the-Jaya-R-Package-for-Efficient-Optimization](https://github.com/rstats-gsoc/gsoc2025/wiki/Enhancing-the-Jaya-R-Package-for-Efficient-Optimization)">Enhancing the Jaya R Package for Efficient Optimization</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>V Tiwari, ND Bokde</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Refining-the-R-Dev-Container](https://github.com/rstats-gsoc/gsoc2025/wiki/Refining-the-R-Dev-Container)">Refining the R Dev Container</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>H Turner, I Emsley, A Shirdhankar</td> |
+|  | <td>bash</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Interactive-diagnostics-for-NLDR-visualizations](https://github.com/rstats-gsoc/gsoc2025/wiki/Interactive-diagnostics-for-NLDR-visualizations)">Interactive diagnostics for NLDR visualizations</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>U Laa, EK Lee</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/ChatR%3A-R-Expert-Chatbot](https://github.com/rstats-gsoc/gsoc2025/wiki/ChatR%3A-R-Expert-Chatbot)">ChatR: R Expert Chatbot</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>M Lawrence, G Becker</td> |
+|  | <td>English</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Expected-Returns%3A-Factor-Formation](https://github.com/rstats-gsoc/gsoc2025/wiki/Expected-Returns%3A-Factor-Formation)">Expected Returns: Factor Formation</a></td> |
+|  | <td>175</td> |
+|  | <td>Need contributor</td> |
+|  | <td>J Shea, B Peterson, H He, B Rodriguez, E Biceroglu</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/ruptures-for-change-point-detection](https://github.com/rstats-gsoc/gsoc2025/wiki/ruptures-for-change-point-detection)">ruptures for change-point detection</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>C Truong, TD Hocking</td> |
+|  | <td>C++</td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Modern-time-series-estimation](https://github.com/rstats-gsoc/gsoc2025/wiki/Modern-time-series-estimation)">Modern-time-series-estimation</a></td> |
+|  | <td>350</td> |
+|  | <td>Need contributor</td> |
+|  | <td>R Killick, CM Gallagher</td> |
+|  | <td></td> |
+|  | </tr> |
+|  | <tr> |
+|  | <td><a class="internal present" href="[/rstats-gsoc/gsoc2025/wiki/Fast-and-Scalable-Dynamic-Quantile-Models](https://github.com/rstats-gsoc/gsoc2025/wiki/Fast-and-Scalable-Dynamic-Quantile-Models)">Fast and Scalable Dynamic Quantile Models</a></td> |
+|  | <td>350</td> |
+|  | <td>Contributor Identified</td> |
+|  | <td>R Barata, R Killick</td> |
+|  | <td>C++</td> |
+|  | </tr> |
+|  | </tbody></table> |
+Project ideas have a ‘Status’ column which describes the current status of mentor and contributor interest. Project ideas where no contributor has yet contacted mentors should be listed as ‘need contributor’. Project ideas where one or more potential contributors are communicating with mentors should have a status of ‘potential contributors’. You can still communicate your interest to mentors to apply to projects with status “potential contributor” – that implies that there is another contributor who has already shown some capability for that project (see below for more details on how we evaluate applications). Projects that need to identify another mentor (e.g. to find a mentor with a specific skill, or from a different institution) should be marked with a status of ‘need mentor’ and the idea page should provide details in the ‘Mentors’ section.
+
+All contributor applications will be discussed by the R mentor community, and proposals will be ranked considering factors such as quality, difficulty, and impact for the R community. Slots are a finite resource granted to R by Google, and only the best proposals will get chosen. In prior years, R has received 4-5 times more applications than slots, so application quality is key.
+
+Contributors, if you have an idea for an R package coding project that is not listed above, please try to find mentors by posting a description of your project idea on the r-gsoc google group. If you find mentors, feel free to add your project idea to this wiki. You should NOT submit any project applications to Google without finding TWO mentors for your project proposal.
+
