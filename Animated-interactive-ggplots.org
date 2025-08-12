@@ -176,7 +176,7 @@ be selected.
 Contributors, please post a link to your test results here.
 - Your name, your solution here
 - Tarun Choudhary, [[https://github.com/busttech/test-solutions-of-animint][Easy]]           ,  [[https://github.com/busttech/test-solutions-of-animint][Medium-test-Solution]]       , [[https://github.com/busttech/test-solutions-of-animint][Medium-Hard-test-Solution]]       , [[https://github.com/animint/animint2/pull/176][Hard-test-Solution]]
-- Biplab Sutradhar, [[https://github.com/biplab-sutradhar/gallery/blob/main/README.md][Solution]]
+- Biplab Sutradhar, [[https://github.com/biplab-sutradhar/galleries/blob/main/README.md][Solution]]
 - Suhaani Agarwal , [[https://github.com/suhaani-agarwal/r/blob/main/README.md][Solutions]] , [[https://github.com/suhaani-agarwal][Github]]
 - Taiwo OMOYENI, [[https://github.com/Shunlexxi/animint2][Solutions]]
 - Lewen Sun, [[https://github.com/lxsun2026/animint2---solution][Solution - hard]]
