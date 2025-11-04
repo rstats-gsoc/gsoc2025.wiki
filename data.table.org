@@ -51,7 +51,7 @@ Potential contributor test results (to edit)
 [[https://github.com/Rdatatable/data.table/issues/6855][issue3]]
 [[https://github.com/Rdatatable/data.table/pull/6870][pr for issue3]]
 
-3. Nitya Singh [[https://github.com/Rdatatable/data.table/issues/7354][issue: cube support for patterns with .SDcols]]
+3) Nitya Singh [[https://github.com/Rdatatable/data.table/issues/7354][issue: cube support for patterns with .SDcols]]
 
 
 
