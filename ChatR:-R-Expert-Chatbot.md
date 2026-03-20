@@ -21,7 +21,7 @@ Every R user would benefit from a more accurate R-oriented chatbot. The bot will
 ## Mentors
 
 - EVALUATING mentor: Michael Lawrence <michafla@gene.com>: Member of R core, experienced with LLM customization and former GSOC mentor.
-- Assisting mentor: Gabriel Becker <gabembecker@gmail.com>: Expert R programmer, committed advocate for new contributors to R and former GSOC mentor.
+- Assisting mentor: Francisco Andrade <francisco.l.andrade@proton.me>: R programmer, applied mathematician with an interest in machine learning and LLM.
 
 ## Tests
 
